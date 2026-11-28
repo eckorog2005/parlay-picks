@@ -56,6 +56,44 @@ Mixed sportsbook and Kalshi prices converted to American odds.
 
 Parlays are high-variance and nothing here is guaranteed.
 
+## Evening Update (5:40 PM ET)
+
+Evening slate note: Magic–Wizards (5:00) is already underway, so I skipped it. I could not find posted lines for Nets–Hornets or 76ers–Rockets, so these tickets use the Thunder–Bucks and Pacers–Bulls props listed on Dimers (updated 5:02 PM ET). No verified spreads or totals again.
+
+**Ticket #5 — Aggressive (4 legs, Thunder–Bucks and Pacers–Bulls assist props)** · est. **+2080**
+
+- **Shai Gilgeous-Alexander (OKC):** Assists **Over 5.5** · +105 (BetMGM)
+- **Ryan Rollins (MIL):** Assists **Under 5.5** · +115 (theScore Bet)
+- **Andrew Nembhard (IND):** Assists **Over 8.5** · +118 (FanDuel)
+- **Tre Jones (CHI):** Assists **Under 5.5** · 44¢ Kalshi (~+127)
+
+Mixed sportsbook and Kalshi prices converted to American odds and multiplied straight.
+
+**Ticket #6 — Aggressive longshot (6 legs, Thunder–Bucks and Pacers–Bulls props)** · est. **+10700**
+
+- **Shai Gilgeous-Alexander (OKC):** Assists **Over 5.5** · +105 (BetMGM)
+- **Ryan Rollins (MIL):** Assists **Under 5.5** · +115 (theScore Bet)
+- **Ryan Rollins (MIL):** Points **Under 14.5** · 46¢ Kalshi (~+117)
+- **Andrew Nembhard (IND):** Assists **Over 8.5** · +118 (FanDuel)
+- **Tre Jones (CHI):** Assists **Under 5.5** · 44¢ Kalshi (~+127)
+- **Josh Giddey (CHI):** Assists **Over 9.5** · 44¢ Kalshi (~+127)
+
+Mixed sportsbook and Kalshi prices converted to American odds and multiplied straight; a sportsbook SGP would pay less.
+
+### Evening analysis
+
+**Ticket #5.** Dimers projects SGA 6.3 assists (line 5.5), Rollins 4.7 (line 5.5), Nembhard 9.1 (8.5) and Jones 5.3 (5.5). Thunder are missing Mara, Jaylin Williams and Topic, so SGA should keep the ball and create more. Rollins' assist Under fits the same story: a Bucks guard in a game where OKC controls the ball. In Chicago, Giddey (ankle, probable) runs the offense, which takes assists from Jones. Nembhard has to carry Indiana's playmaking with Haliburton out and McConnell day-to-day. The pairs are independent across games. Edges are 5–8% per the model, small, so this is a lean, not a lock. Confidence 3/10.
+
+**Ticket #6.** Adds Rollins Under 14.5 points (model 13.7) and Giddey Over 9.5 assists (model 9.3, thin 49.2%). Rollins' two unders are positively correlated, since a quiet night lowers both. The Giddey over and Jones under are also correlated, since both depend on Giddey handling the ball. Biggest risks: Giddey's ankle (probable, not cleared), and a close game keeping Rollins on the floor late. Confidence 1/10.
+
+### Injury/status changes
+
+- **Brandon Miller (CHA) Under 21.5 (Ticket #4):** Schröder and Knueppel remain out and Allen is probable, so usage risk for the Under is real.
+- **Alperen Şengün (HOU) Under 20.5 (Ticket #4):** Steven Adams is out, which could raise Şengün's workload and hurt the Under.
+- **VJ Edgecombe (PHI) Rebounds Under 5.5 (Ticket #3):** Embiid is out, so more rebounds are available. This leg is weaker than in the morning.
+- **Josh Giddey (CHI) legs (Tickets #2, #6):** Listed day-to-day with an ankle issue, probable for tonight.
+- **Magic–Wizards legs (Tickets #1, #4):** The game was in progress when I checked, so I could not re-check them. Black (ORL) is questionable per Covers; Porter Jr. is out.
+
 Sources:
 - [Dimers: NBA player props 11/28/2026](https://www.dimers.com/nba/news/nba-player-props-11-28-2026-ac)
 - [FanDuel Research: NBA props for Saturday Nov. 28 (via search summary)](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
