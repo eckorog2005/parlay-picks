@@ -2,103 +2,86 @@
 title: Parlay Picks
 ---
 
-# Today's Parlay Picks — 2026-11-29
+# Today's Parlay Picks — 2026-11-30
 
 > ⚠️ **Just for fun.** AI-generated picks, not betting advice, no guarantees. Gamble responsibly — 1-800-GAMBLER.
 
-Slate: NFL Week 12 Sunday plus a 7-game NBA Sunday (Heat–Cavs 3:30, Lakers–Grizzlies 4:00, Celtics–Spurs 4:00, Suns–Jazz 5:00, Pelicans–Blazers 6:00, Magic–Pistons 6:00, Clippers–Warriors 8:30 PM ET). Morning run: many prop prices were not posted in the sources I could reach, so leg odds marked "est." are my assumption (about -115), not a posted price. Combined odds are rough. Confirm every line and injury status before betting.
+Slate: NFL Monday Night Football (Panthers @ Buccaneers, 8:15 PM ET) plus a 7-game NBA Monday (DEN@DET, WAS@CHA 7:00; LAL@HOU, OKC@BKN 7:30; BOS@DAL, SA@MIL 8:00; NO@SAC 10:00 PM ET). Morning run: I could find posted player props only for the MNF game. No NBA props were retrievable, so the NBA legs are game lines only. Game lines come from one book shown on CBS Sports (not named); MNF props are from a Sports Betting Dime table (books mostly unnamed). Combined odds are straight multiplications of leg prices. Same-game legs are correlated, so a real sportsbook SGP price will usually be shorter. Confirm every line and injury status before betting.
 
-**Ticket #1 — Conservative (2 legs, two home favorites)** · est. **+264**
+**Ticket #1 — Conservative (3 legs, favorites)** · est. **+237**
 
-- **Vikings (MIN):** Spread **MIN -7** · -110 (est., DraftKings per CBS)
-- **Commanders (WAS):** Spread **WAS -6.5** · -110 (est., DraftKings per CBS)
+- **Thunder (OKC):** Spread **OKC -8.5** · -112 (CBS)
+- **Spurs (SA):** Moneyline **SA win** · -719 (CBS)
+- **Buccaneers (TB):** Moneyline **TB win** · -178 (CBS)
 
-Spreads were quoted by CBS from DraftKings; -110 juice is assumed.
+**Ticket #2 — Aggressive (5 legs, MNF same-game props: Bucs run game, Panthers one-dimensional)** · est. **+2284**
 
-**Ticket #2 — Aggressive (4 legs, NFL multi-game yardage props)** · est. **+1130**
+- **Bucky Irving (TB):** Rush attempts **Over 18.5** · -110 (Novig, -108)
+- **Chuba Hubbard (CAR):** Rushing yards **Under 65.5** · -115 (BetMGM)
+- **Bryce Young (CAR):** Interceptions **Over 0.5** · -104 (Novig)
+- **Baker Mayfield (TB):** Passing yards **Under 201.5** · -115
+- **Bucky Irving (TB):** Anytime TD **Yes** · -122 (Polymarket)
 
-- **Trevor Lawrence (JAX):** Passing yards **Over 260.5** · -115 (est., line from FanDuel)
-- **Derrick Henry (BAL):** Rushing yards **Over 54.5** · -115 (est.)
-- **Jaxon Smith-Njigba (SEA):** Receiving yards **Over 94.5** · -115 (est.)
-- **Mac Jones (SF):** Passing yards **Under 207.5** · -113 (Predictem listing)
+Irving's anytime TD price is a prediction-market price converted to American odds. A sportsbook SGP price for these correlated legs will be shorter than +2284.
 
-Lines vary by source (Smith-Njigba is 88.5 to 96.5 elsewhere). Shop the number.
+**Ticket #3 — Aggressive (6 legs, longshot: MNF props plus NBA favorites)** · est. **+3298**
 
-**Ticket #3 — Aggressive (4 legs, NBA multi-game props)** · est. **+2080**
+- **Bucky Irving (TB):** Rush attempts **Over 18.5** · -110 (Novig, -108)
+- **Chuba Hubbard (CAR):** Rushing yards **Under 65.5** · -115 (BetMGM)
+- **Buccaneers (TB):** Moneyline **TB win** · -178 (CBS)
+- **Thunder (OKC):** Spread **OKC -8.5** · -112 (CBS)
+- **Spurs (SA):** Spread **SA -13.5** · -105 (CBS)
+- **Celtics (BOS):** Moneyline **BOS win** · -154 (CBS)
 
-- **Jusuf Nurkic (UTA):** Rebounds **Over 8.5** · +118 (FanDuel)
-- **Miles Bridges (UTA):** Points **Over 14.5** · 46¢ Kalshi (~+117)
-- **Deni Avdija (POR):** Assists **Over 6.5** · +114 (BetRivers)
-- **Luka Dončić (LAL):** Assists **Over 7.5** · +115 (BetMGM)
+**Ticket #4 — Aggressive (4 legs, MNF same-game props: Panthers pass-heavy script)** · est. **+1329**
 
-Kalshi prices converted to American odds. Same-game legs from Suns–Jazz.
+- **Bryce Young (CAR):** Passing yards **Over 232.5** · -115
+- **Bryce Young (CAR):** Completions **Over 21.5** · +115
+- **Tetairoa McMillan (CAR):** Receiving yards **Over 58.5** · -115
+- **Jalen Coker (CAR):** Receptions **Over 3.5** · -118
 
-**Ticket #4 — Aggressive Longshot (6 legs, TD scorers plus yardage)** · est. **+8800**
-
-- **Nico Collins (HOU):** Anytime TD **Yes** · +125 (DraftKings)
-- **Ja'Marr Chase (CIN):** Anytime TD **Yes** · -135 (DraftKings)
-- **Jaxon Smith-Njigba (SEA):** Anytime TD **Yes** · +125 (DraftKings)
-- **Braelon Allen (NYJ):** Anytime TD **Yes** · +190 (DraftKings)
-- **Trevor Lawrence (JAX):** Passing yards **Over 260.5** · -115 (est.)
-- **Derrick Henry (BAL):** Rushing yards **Over 54.5** · -115 (est.)
-
-Very low hit rate by design. Treat as a lottery ticket.
-
-## Analysis
+## Explanations & Analysis
 
 ### Ticket #1 — Conservative
-**Vikings -7 vs ATL:** CBS projects a 24–14 Minnesota win. Atlanta is on a three-game losing streak and is missing LG Matthew Bergeron. Minnesota has its own holes, with WR Jordan Addison and OT Christian Darrisaw both out, and the Under has hit nine straight Vikings games. That caps the upside, but a 7-point cover needs only a modest margin. **Commanders -6.5 at ARI:** Arizona's QB Carson Beck is out, so Josh Johnson starts, and the Cardinals have lost three straight by 14+. Washington is coming off a win and Jayden Daniels has been productive. Correlation is mild: two favorites cover independently. Risk: both are near key numbers (7, 6.5) and a backdoor cover is possible. Confidence 6/10.
 
-### Ticket #2 — NFL yardage props
-**Lawrence over 260.5:** Tennessee ranks last in passing defense and has allowed 300+ team passing yards in four straight; Lawrence threw for 353 against them two weeks ago. SportsLine projects 283. **Henry over 54.5:** he ran for 94 on 13 carries last week, averages 100.7 yards per game against Houston, and projects to 75. The risk is game script if Baltimore trails and abandons the run. **Smith-Njigba over 94.5:** he averages 120.7 yards per game, had 102 in the first meeting, and San Francisco is 22nd in pass defense. Projection 106. **Jones under 207.5:** Brock Purdy is out (ankle), so backup Mac Jones makes his first start of the year, and Christian McCaffrey should carry more of the load. Note Jones's under correlates with a Seattle shootout poorly (a 49ers trailing script boosts passing), which is the main tension on this ticket. Mike Evans (Achilles) is questionable, which also hurts the SF passing game. Confidence 4/10.
+- **OKC -8.5 at BKN:** OKC is a -330 moneyline favorite. The injury list shows several Thunder players out (Holmgren, J. Williams, Wallace, Mara, Topic), so this is a depth-driven favorite, not a full-strength one. Brooklyn is also missing Moe Wagner (knee). The spread leg is the shakiest of the three.
+- **SA -719 at MIL:** Milwaukee is without Myles Turner (knee, out until at least Dec 2). The Spurs list Quaintance and Tobias Harris out, which is minor against a 13.5-point spread.
+- **TB ML (-178) vs CAR:** Tampa is a 3-point home favorite. Prior-meeting notes in the sources put Carolina's rush defense at 127.3 yards per game allowed.
+- **Game script correlation:** The legs are independent games, so there is no negative correlation. The risk is a single upset.
+- **Confidence: 6/10.** All three legs are favorites; the OKC injury list is the main concern.
 
-### Ticket #3 — NBA props
-These come from model-flagged values (Dimers), each projected above its line: Nurkic rebounds 9.2 vs 8.5, Bridges points 15.6 vs 14.5, Avdija assists 7.2 vs 6.5, Dončić assists 7.9 vs 7.5. Edges are small (about 5–8%), so this is a high-variance stack with no real cushion. Nurkic and Bridges share the Suns–Jazz game and both benefit from a normal-minutes, competitive game. Blowout risk (starters resting in the fourth) is the main hazard. I could not verify NBA injury reports this morning, so recheck them. Confidence 3/10.
+### Ticket #2 — Aggressive MNF props
 
-### Ticket #4 — Longshot
-Collins has scored in each of his last three games and is C.J. Stroud's top target against a Ravens defense that just allowed 35. Chase was quiet Monday (5 for 31) but Joe Burrow should look his way against a Saints team vulnerable to big plays, though Tee Higgins (hamstring) is questionable, which would raise Chase's target share. Smith-Njigba has missed a TD in only three of ten games. Allen is a price play (+190) as the Jets lean on the run. Lawrence and Henry add the yardage legs from Ticket #2. Correlation: Collins and Henry sit in the same game (Houston-Baltimore), where a Houston-trailing script helps Collins but hurts Henry's rushes. Confidence 1/10.
+- **Irving Over 18.5 rush attempts:** He has cleared this number in 5 of his last 6 games, averaging 21.5. Carolina allows 127.3 rush yards per game and 4.61 yards per carry. A Tampa lead keeps him carrying the ball.
+- **Hubbard Under 65.5 rush yards:** Tampa allows 82.1 rush yards per game and 3.57 yards per attempt. Hubbard has not topped 64.5 yards in 7 straight games against top-10 rush defenses (28.7 average).
+- **Young Over 0.5 INT:** He has thrown an INT in 4 of his last 5 games, and Tampa averages 1.6 defensive INTs per game. This is a high-price-per-risk leg at -104.
+- **Mayfield Under 201.5 pass yards:** Analysts in the search results note he has fallen short of about 203 in five of seven starts this season. A run-heavy Tampa script fits this under.
+- **Irving anytime TD (-122):** It is the shortest TD price on the Bucs, supported by Carolina's rush-defense numbers above.
+- **Correlation check:** Positive. A Tampa lead lifts Irving's carries, TD chance, and Hubbard's under, and trims Mayfield's yards. The negative risk is a shootout, where Mayfield's under and Irving's TD can pull in opposite directions. Hubbard's under also suffers if Carolina leads.
+- **Confidence: 4/10.** Five legs all must hit and a competitive game breaks several of them.
 
-## Evening Update (5:35 PM ET)
+### Ticket #3 — Aggressive longshot
 
-Search results for tonight were thin: I could not find fresh NFL Sunday-night lines or a live NBA injury report, so the new tickets use only NBA games that had not tipped off yet, with lines from the Dimers 11/29 page. Several morning games (the early NFL slate, Heat–Cavs, Lakers–Grizzlies, Celtics–Spurs, Suns–Jazz) are already underway or finished, so check their status before relying on those morning legs.
+- **Props (Irving attempts, Hubbard under):** Same reasoning as Ticket #2, with a correlated Tampa ML to match.
+- **NBA favorites (OKC -8.5, SA -13.5, BOS ML):** OKC and SA are covered above. Boston (-154 at DAL) is a modest favorite. Dallas lists Lively (foot) and Lawal out, with Gafford and Caleb Martin game-time decisions, but Mitchell Robinson (BOS, illness) is also a game-time decision. SA -13.5 is the biggest stretch on the card, so it is the leg most likely to cost the ticket.
+- **Correlation check:** Independent across games, with the Tampa legs correlated.
+- **Confidence: 3/10.** Six legs including a 13.5-point spread; this is a longshot.
 
-**Injury/status changes**
+### Ticket #4 — Aggressive Panthers passing script
 
-- Brock Purdy (SF) is still Out per the 6:15 AM practice-report page, so Ticket #2's Mac Jones leg stands as built. Mike Evans (SF) is still listed questionable.
-- Tee Higgins (CIN) is still questionable and Jordan Addison (MIN) is still Out. No later game-day update was found.
-- Suns–Jazz (5:00) and Lakers–Grizzlies (4:00) legs in Ticket #3 are in progress or done. I could not check final results or late scratches.
+- **Young Over 232.5 pass yards and Over 21.5 completions:** One source reports he has exceeded 235.5 passing yards in seven of 10 games. The completions over pays +115, which fits a trailing-script volume game.
+- **McMillan Over 58.5 receiving yards and Coker Over 3.5 receptions:** They are the top Carolina targets in the props table (McMillan 4.5 receptions, Coker 3.5). These legs rise together if Young throws a lot.
+- **Correlation check:** The legs are positively correlated. The conflict is with Tickets #2 and #3, so do not stack all of them. The risk is a Carolina run-heavy game or an early Tampa blowout that drains their passing efficiency.
+- **Confidence: 4/10.**
 
-**Ticket #5 — Aggressive (4 legs, NBA props from two 6:00 PM games)** · est. **+3000**
+Note: I did not use NBA player props or any NBA ticket with prop legs, because no NBA prop lines were retrievable this morning. An evening run may find more.
 
-- **Deni Avdija (POR):** Assists **Over 6.5** · +116 (FanDuel)
-- **Herbert Jones (NOP):** Steals **Over 1.5** · +148 (FanDuel)
-- **Paul Reed (ORL):** Rebounds **Over 7.5** · 41¢ Kalshi (~+144)
-- **Anthony Black (ORL):** Points **Over 14.5** · 42¢ Kalshi (~+138)
+Parlays are high-variance and nothing here is guaranteed.
 
-Kalshi prices converted to American odds. Combined odds multiply the legs as if independent.
+**Sources:**
 
-**Ticket #6 — Aggressive Longshot (5 legs, NBA props across three games)** · est. **+8500**
-
-- **Deni Avdija (POR):** Assists **Over 6.5** · +116 (FanDuel)
-- **Herbert Jones (NOP):** Steals **Over 1.5** · +148 (FanDuel)
-- **Paul Reed (ORL):** Rebounds **Over 7.5** · 41¢ Kalshi (~+144)
-- **Anthony Black (ORL):** Points **Over 14.5** · 42¢ Kalshi (~+138)
-- **De'Anthony Melton (GSW):** Points **Over 14.5** · 36¢ Kalshi (~+178)
-
-Kalshi prices converted to American odds. Only five legs because I could not find a sixth line with a clear edge; it overlaps heavily with Ticket #5.
-
-### Evening analysis
-
-**Ticket #5:** Every leg is a Dimers model pick projected near its line, so the edges are small and this is a coin-flip stack. Avdija projects 6.9 assists vs 6.5 (6.1% edge), Jones 1.4 steals vs a 1.5 line at +148 (7.9% edge, a price play), Reed 7.1 rebounds vs 7.5 (7.0% edge) and Black 13.3 points vs 14.5 (5.7% edge). Note that Reed and Black project below their lines; the edge comes from the price, not the projection, so these are the weakest legs. Avdija and Jones share Pelicans–Blazers, where a close game helps both, while Reed and Black share Magic–Pistons and need normal minutes. Blowout risk and missing injury info are the main hazards. Confidence 2/10.
-
-**Ticket #6:** Adds Melton over 14.5 points (Clippers–Warriors, 8:30 PM). Dimers projects 13.2 against the line, so this leg is also price-driven (36¢, 11.6% edge). With five sub-50% legs this is a lottery ticket. Confidence 1/10.
-
-**Reminder:** parlays are high-variance and nothing here is guaranteed.
-
-Sources:
-- [Dimers NBA props 11/29/2026](https://www.dimers.com/nba/news/nba-player-props-11-29-2026-ac)
-- [CBS Sports Week 12 picks and odds](https://www.cbssports.com/nfl/news/nfl-week-12-picks-odds-best-bets-broncos-steelers-49ers-seahawks/)
-- [CBS Sports anytime TD picks, Week 12](https://www.cbssports.com/betting/news/jaxon-smith-njigba-jamarr-chase-among-best-anytime-touchdown-scorer-picks-for-nfl-week-12-sunday-slate/)
-- [CBS Sports Week 12 player props](https://www.cbssports.com/betting/news/2026-week-12-nfl-player-props-picks-odds-best-bets-for-sunday-games-include-trevor-lawrence-derrick-henry/)
-- [Sportsbetting Dime Week 12 injury report](https://www.sportsbettingdime.com/news/nfl/week-12-nfl-injury-report-latest-brock-purdy-justin-herbert-tee-higgins-brock-bowers-more/)
-- [Predictem Week 12 Sunday props](https://www.predictem.com/nfl/best-nfl-player-props-week-12-sunday-picks-for-nov-29/)
+- [CBS Sports NBA odds](https://www.cbssports.com/nba/odds/)
+- [CBS Sports NFL odds](https://www.cbssports.com/nfl/odds/)
+- [CBS Sports NBA injuries](https://www.cbssports.com/nba/injuries/)
+- [Sports Betting Dime: Panthers vs Buccaneers MNF props](https://www.sportsbettingdime.com/news/nfl/panthers-vs-buccaneers-touchdown-picks-player-props-mnf/)
+- [Search summaries of FanDuel, VSiN and SI MNF previews (pages not directly readable)](https://vsin.com/nfl/panthers-vs-buccaneers-predictions-week-12-monday-night-football-odds-picks-and-player-props/)
