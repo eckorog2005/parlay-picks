@@ -78,6 +78,65 @@ Note: I did not use NBA player props or any NBA ticket with prop legs, because n
 
 Parlays are high-variance and nothing here is guaranteed.
 
+## Evening Update (5:40 PM ET)
+
+Evening re-check: NBA player props still were not retrievable, so no NBA prop legs. New tickets use MNF props from the Sports Betting Dime table (different markets than the morning tickets) plus current CBS game lines. Combined odds are straight multiplications; same-game legs are correlated, so a real SGP price will be shorter. Confirm lines and injuries before betting.
+
+**Injury/status changes:**
+
+- Spurs: Victor Wembanyama is listed out (back). The SA spread is now -8.5 (-106) and the moneyline -340, versus -13.5 and -719 in the morning. Morning Ticket #1 (SA ML) and Ticket #3 (SA -13.5) are materially weaker or priced stale. Treat them with caution.
+- Thunder: the spread moved to OKC -9.5 (-105) from -8.5. Morning Tickets #1 and #3 laid -8.5 at -112, so check the current number. Still no Holmgren, J. Williams or Wallace.
+- Celtics: Paul George is out (rest) and Mitchell Robinson is a game-time decision. BOS ML is now -132 (was -154), which helps Ticket #3.
+- Buccaneers moneyline is now -176 (was -178), the spread is -3 to -3.5. No MNF injury news was retrievable.
+
+**Ticket #5 — Conservative (3 legs, favorites)** · est. **+206**
+
+- **Buccaneers (TB):** Moneyline **TB win** · -176 (CBS)
+- **Thunder (OKC):** Moneyline **OKC win** · -334 (CBS)
+- **Rockets (HOU):** Moneyline **HOU win** · -200 (CBS)
+
+**Ticket #6 — Aggressive (5 legs, MNF Tampa rushing-script props)** · est. **+2959**
+
+- **Bucky Irving (TB):** Rushing yards **Over 82.5** · -115
+- **Kenneth Gainwell (TB):** Rush attempts **Over 5.5** · -125
+- **Baker Mayfield (TB):** Completions **Over 18.5** · -143
+- **Tommy Tremble (CAR):** Receiving yards **Under 19.5** · -115
+- **Emeka Egbuka (TB):** Anytime TD **Yes** · +186
+
+**Ticket #7 — Aggressive (6 legs, longshot: Carolina stays close plus NBA favorites)** · est. **+2960**
+
+- **Panthers (CAR):** Spread **CAR +3.5** · -111 (CBS)
+- **Tetairoa McMillan (CAR):** Receptions **Over 4.5** · -115
+- **Chuba Hubbard (CAR):** Receptions **Over 2.5** · -167
+- **Chuba Hubbard (CAR):** Anytime TD **Yes** · +104
+- **Rockets (HOU):** Moneyline **HOU win** · -200 (CBS)
+- **Celtics (BOS):** Moneyline **BOS win** · -132 (CBS)
+
+Prop prices in Tickets #6 and #7 come from a Sports Betting Dime table where most books are not named. Hubbard's and Irving's lines may vary by book.
+
+### Evening analysis
+
+**Ticket #5 — Conservative**
+
+- **TB ML (-176):** Tampa is a 3 to 3.5 point home favorite vs a Carolina team the sources put at 127.3 rush yards allowed per game.
+- **OKC ML (-334):** At BKN, which is without Moe Wagner and Nolan Traore. OKC is depleted too (Holmgren, J. Williams, Wallace out) but still a clear favorite; the moneyline avoids the spread move to -9.5.
+- **HOU ML (-200):** Home vs LAL at -6.5. The only Rockets listing is Isaiah Crawford out, which is minor. LAL injuries were not retrievable, which is a gap.
+- **Correlation:** Independent games. Risk is one upset. **Confidence: 6/10.**
+
+**Ticket #6 — Aggressive MNF props**
+
+- **Irving Over 82.5 rush yds and Gainwell Over 5.5 attempts:** Both lean on Tampa's rushing game vs a defense allowing 127.3 yards per game and 4.61 yards per carry. Irving averaged 21.5 carries over his last six (morning notes).
+- **Mayfield Over 18.5 completions (-143):** Short completions fit a ball-control script; this stays compatible with the rushing legs since it is volume-based, not yards-based.
+- **Tremble Under 19.5 rec yds:** Carolina's third option in a game where Tampa controls the clock.
+- **Egbuka anytime TD (+186):** Tampa's top receiving TD price at plus money.
+- **Correlation:** Positive on a Tampa lead. Negative risk: Mayfield completions over and Irving rushing over can pull against each other if Tampa is passing from behind, and a Carolina comeback hurts everything. This ticket conflicts with Ticket #7. **Confidence: 4/10.**
+
+**Ticket #7 — Aggressive longshot**
+
+- **CAR +3.5, McMillan Over 4.5 rec, Hubbard Over 2.5 rec and anytime TD:** A close game keeps Carolina targeting McMillan and Hubbard. Hubbard anytime TD at +104 is the best Carolina TD value in the table.
+- **HOU ML and BOS ML:** Both are modest road or home favorites; Boston is without George but Dallas is missing Lively and Lawal, with Gafford and Martin game-time decisions.
+- **Correlation:** Carolina legs are positively correlated. Hubbard's reception leg conflicts with Ticket #2's Hubbard-under rushing idea, so do not stack. **Confidence: 3/10.**
+
 **Sources:**
 
 - [CBS Sports NBA odds](https://www.cbssports.com/nba/odds/)
