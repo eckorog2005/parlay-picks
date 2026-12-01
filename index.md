@@ -96,6 +96,73 @@ Mixed sources (CBS, Dimers, FanDuel, Kalshi); the total and Heat price are Dimer
 - **Risk and correlation:** Six legs, so one miss ends it. Treat as a lottery ticket.
 - **Confidence: 2/10.**
 
+## Evening Update (5:45 PM ET)
+
+Fresh tickets from the latest lines. Game lines are from CBS Sports (book not named); prop prices come from Dimers (Kalshi cents converted to American odds, plus DraftKings/BetRivers) and the Action Network, SI, Covers and Wagertalk previews. No official injury report could be retrieved, so confirm every status before tip. Combined odds are straight multiplications of leg prices, and same-game legs are correlated, so a real SGP price will usually be shorter.
+
+**Injury/status changes**
+
+- Stephen Curry is reported out for GS (Action Network via search summary). That raises usage for Warriors guards and wings and favors Warriors overs. No morning ticket used a GS leg.
+- Josh Hart is reported out for NY (Action Network via search summary), so more playmaking runs through Brunson. No morning ticket used a NY leg.
+- Hachimura conflict: morning Ticket #3 has Hachimura Rebounds Under 5.5, but Covers' parlay uses Rui Hachimura 6+ rebounds. Treat that morning leg as shakier.
+- Haliburton and Embiid (morning Tickets #1 and #3) could not be re-confirmed.
+
+**Ticket #6 — Aggressive (4 legs, Jazz @ Warriors same-game props)** · est. **+2943**
+
+- **Brice Sensabaugh (UTA):** Points **Over 14.5** · +163 (Kalshi, 38¢)
+- **Brandin Podziemski (GS):** Rebounds **Over 5.5** · +156 (Kalshi, 39¢)
+- **Jusuf Nurkic (UTA):** Assists **Over 6.5** · +100 (Wagertalk)
+- **Darryn Peterson (UTA):** Rebounds **Over 4.5** · +126 (DraftKings)
+
+Kalshi prices are converted to American odds. Dimers lists Nurkic Under 5.5 assists at a different line, so the two sources disagree on him.
+
+**Ticket #7 — Aggressive (5 legs, multi-game props)** · est. **+4235**
+
+- **Jalen Brunson (NY):** Points **Over 24.5 (25+)** · -167 (SI)
+- **Jabari Smith (HOU):** Points **Over 14.5** · +122 (Kalshi, 45¢)
+- **Andrew Wiggins (MIA):** Points **Over 9.5** · +138 (Kalshi, 42¢)
+- **Jrue Holiday (POR):** Rebounds **Over 4.5** · +125 (DraftKings)
+- **Ayo Dosunmu (MIN):** Rebounds **Over 4.5** · +128 (BetRivers)
+
+Kalshi prices are converted to American odds. The source did not state teams for Wiggins, Holiday or Dosunmu; the teams shown are my assumption.
+
+**Ticket #8 — Aggressive longshot (6 legs, favorites + props)** · est. **+3600**
+
+- **Knicks (NY):** Spread **-8.5** · -105
+- **Suns (PHX):** Spread **-6.5** · -118
+- **Warriors (GS):** Spread **-4.5** · -108
+- **Heat (MIA):** Moneyline **MIA win** · -166
+- **Jalen Brunson (NY):** Points **Over 24.5 (25+)** · -167 (SI)
+- **Scoot Henderson (POR):** Points **Over 14.5** · +108 (Kalshi, 47¢)
+
+Spreads and the Heat price are from CBS Sports (book not named). Other outlets list Knicks -7.5 and Warriors -3.5, so shop the number.
+
+### Evening analysis
+
+#### Ticket #6 — Jazz @ Warriors props
+
+- **Matchup and usage:** Sensabaugh projects 15.2 points on a 14.5 line and Podziemski 5.6 rebounds on 5.5 (Dimers). Nurkic's 6.5 assists is backed by Wagertalk, which notes GS allows the 7th most assists (28.1 per game). Peterson's 4.5 rebounds is a coin flip at +126.
+- **Defensive matchups:** Golden State's assist-friendly defense is the only rank I retrieved. Other ranks were not found.
+- **Game script:** With Curry out the Warriors lean over, per Action Network. A 216.5 total with a 4.5-point spread keeps starters in. All four legs want pace and a close game.
+- **Risk and correlation:** All four legs sit on one game, so one blowout or slow game hurts all of them. Podziemski and Peterson both depend on rebound volume. Each Dimers edge is small.
+- **Confidence: 3/10.**
+
+#### Ticket #7 — Multi-game props
+
+- **Matchup and usage:** Brunson 25+ at -167 is the anchor, with Hart out and more playmaking running through him. Smith projects 14.6 on a 14.5 line, Wiggins 10.3 on 9.5, and Holiday and Dosunmu sit right on 4.5 rebounds, so those two are priced only by the plus-money.
+- **Defensive matchups:** Not retrieved this run.
+- **Game script:** Five different games, so legs are independent. NY -8.5 is a blowout risk for Brunson's minutes.
+- **Risk and correlation:** Holiday and Dosunmu are in the same game (MIN @ POR) and both need rebounds, so one is usually at the other's expense. Five legs near 50% each is a long shot.
+- **Confidence: 3/10.**
+
+#### Ticket #8 — Longshot
+
+- **Matchup and usage:** Chalky sides: NY, PHX and GS spreads plus Miami at home. SI notes the Clippers are 0-10 on the road. Brunson and Henderson are the prop legs.
+- **Defensive matchups:** Not retrieved.
+- **Game script:** Knicks cover and Brunson 25+ correlate, but a lopsided win can cut his fourth quarter. Henderson over is independent.
+- **Risk and correlation:** Three spreads make this several coin flips in a row. The Warriors number differs by outlet, and Curry's absence is the main swing.
+- **Confidence: 2/10.**
+
 Sources:
 - [CBS Sports NBA odds](https://www.cbssports.com/nba/odds/)
 - [Dimers — NBA best bets 12/1/2026](https://www.dimers.com/nba/news/nba-best-bets-12-01-2026-ac)
@@ -103,5 +170,10 @@ Sources:
 - [Dimers — Knicks vs Bulls prediction](https://www.dimers.com/nba/predictions/2026_43_chi_nyk)
 - [Action Network — Pacers vs Cavaliers (via search summary)](https://www.actionnetwork.com/nba/indiana-pacers-vs-cleveland-cavaliers-prediction-pick-nba-odds-for-tuesday-december-1)
 - [Sports Mole — NBA picks 1 December 2026 (via search summary)](https://www.sportsmole.co.uk/basketball/new-york-knicks/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--1-december-2026_610258.html)
+- [Action Network — NBA best bets Dec 1](https://www.actionnetwork.com/nba/nba-best-bets-for-cavaliers-vs-pacers-blazers-vs-wolves-more-tuesday-december-1)
+- [SI — NBA best bets (Brunson, Hawks-Heat, Clippers-Suns)](https://www.si.com/betting/nba-best-bets-today-predictions-prop-bets-for-jalen-brunson-hawks-vs-heat-clippers-vs-suns)
+- [Covers — Best NBA parlays Dec 1](https://www.covers.com/nba/top-parlays-combos-dec-1-2026)
+- [Wagertalk — NBA player props Dec 1](https://www.wagertalk.com/news/nba/best-nba-player-props-today-picks-predictions-for-december-1/)
+- [SI — Clippers vs Suns props Dec 1](https://si.com/betting/clippers-vs-suns-prediction-odds-and-best-nba-prop-bets-for-tuesday-dec-1-2026)
 
 Parlays are high-variance and nothing here is guaranteed.
