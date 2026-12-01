@@ -30,9 +30,9 @@ Kalshi prediction-market prices (cents) are converted to American odds.
 - **Tyrese Haliburton (IND):** Assists **Over 6.5** · +115
 - **Pascal Siakam (IND):** Assists **Over 3.5** · +133 (BetRivers)
 - **Matas Buzelis (CHI):** Rebounds **Over 5.5** · +117 (Kalshi, 46¢)
-- **Rui Hachimura (LAL):** Rebounds **Under 5.5** · +100 (BetMGM)
+- **Rui Hachimura (LAC/PHX):** Rebounds **Under 5.5** · +100 (BetMGM)
 
-Haliburton's book was not named in the source. Kalshi price converted to American odds.
+Haliburton's book was not named in the source. Hachimura's team was not stated in the source, only that he is in the LAC @ PHX game. Kalshi price converted to American odds.
 
 **Ticket #4 — Aggressive (4 legs, underdogs and value sides)** · est. **+1313**
 
