@@ -77,9 +77,53 @@ Another listing had Wizards +10.5 at -104, so shop the number.
 - Nacua is reported out (knee) and Adams is on IR. Williams' status was reported as both questionable and expected to play.
 - Several odds sites (FanDuel, BettingPros, Athlon) could not be fetched from this environment, so NBA injuries and props were not available.
 
+## Evening Update (5:40 PM ET)
+
+Only the Chiefs-Rams game had fresh prop prices I could retrieve. NBA props and injury reports were still unavailable, so the new tickets are NFL-only and the NBA legs from the morning stand as posted. Combined odds multiply listed prices and ignore correlation, so they are estimates.
+
+**Ticket #5 — Aggressive (4 legs, touchdown-heavy shootout SGP)** · est. **+2642**
+
+- **Matthew Stafford (LAR):** Passing Yards **Over 209.5** · -110 (DraftKings)
+- **Kyren Williams (LAR):** Anytime TD **Yes** · +140 (DraftKings)
+- **Travis Kelce (KC):** Anytime TD **Yes** · +220 (Fanatics)
+- **Kenneth Walker III (KC):** Anytime TD **Yes** · -115
+
+Walker's price is the morning figure and was not re-checked this evening.
+
+**Ticket #6 — Aggressive (4 legs, volume props SGP)** · est. **+1113**
+
+- **Matthew Stafford (LAR):** Passing Yards **Over 209.5** · -110 (DraftKings)
+- **Kyren Williams (LAR):** Receiving Yards **Over 20.5** · -111
+- **Blake Corum (LAR):** Rush Attempts **Over 15.5** · -127
+- **Travis Kelce (KC):** Receiving Yards **Over 48.5** · -115 (BetMGM)
+
+Williams, Corum and Kelce prices are morning figures and were not re-checked this evening.
+
+### Evening analysis
+
+**Ticket #5**
+
+- **Stafford over 209.5:** Pickswise and Fantasy Alarm both like his yardage (209.5 at -110, 208.5 at -115). With the Rams' receiving corps thin, the line is only moderately above a typical Stafford floor, but check-down volume to backs and Kelce-style tight ends keeps attempts high.
+- **Williams ATD +140 and Kelce ATD +220:** Pickswise argues Williams' price overreacts to Corum's workload. Kelce at +220 is the best-priced touchdown threat on the Chiefs side if he is healthy; his back, calf and ankle issues are the risk.
+- **Walker ATD:** Goal-line back for Kansas City on his return from a groin absence. Snap limits are the risk.
+- **Correlation check:** The two Rams legs help each other (passing volume feeds checkdown scoring). Both teams scoring touchdowns is the common thread, so a low-scoring game sinks three legs at once. Confidence **2/10**, a lottery ticket.
+
+**Ticket #6**
+
+- **Stafford over, Williams receiving, Corum attempts:** These legs all need the Rams to stay in the game: passing volume, checkdowns and a running game that still gets 16 carries. A Rams blowout loss would raise Stafford's attempts but cut Corum's carries.
+- **Kelce receiving yards:** The line dropped from 50.5 to 48.5 on his health, so confirm his status before kickoff.
+- **Correlation check:** Stafford over and Corum attempts over pull slightly against each other. Confidence **4/10**.
+
+**Injury/status changes**
+
+- Official Chiefs and Rams inactives post about 90 minutes before the 8:15 PM ET kickoff and I could not retrieve them. Re-check Kelce, Walker and Kyren Williams, who all carry questions in the morning picks.
+
 Parlays are high-variance and nothing here is guaranteed.
 
 Sources:
+- [Pickswise: Chiefs vs Rams player props](https://www.pickswise.com/nfl/news/chiefs-vs-rams-player-props-tnf-best-bets-and-predictions/)
+- [Pickswise: Chiefs vs Rams same game parlay](https://www.pickswise.com/nfl/news/chiefs-vs-rams-same-game-parlay-best-sgp-picks/)
+- [Fantasy Alarm: TNF best bets 12/3](https://www.fantasyalarm.com/articles/nfl/nfl-best-bets/nfl-best-bets-thursday-night-football-chiefs-vs-rams-picks-12-3/199431)
 - [SI: Week 13 opening odds](https://www.si.com/betting/nfl-week-13-opening-odds-for-every-game-chiefs-texans-seahawks-favored-in-primetime-bears-favored-vs-jags-2026)
 - [SI: Chiefs vs Rams prop bets](https://www.si.com/betting/chiefs-vs-rams-best-nfl-prop-bets-for-thursday-night-football-in-week-13-fade-patrick-mahomes-2026)
 - [Sportsbetting Dime: Chiefs vs Rams TD picks and props](https://www.sportsbettingdime.com/news/nfl/chiefs-vs-rams-touchdown-picks-player-props-bet-tnf/)
