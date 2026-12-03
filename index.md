@@ -2,78 +2,87 @@
 title: Parlay Picks
 ---
 
-# Today's Parlay Picks — 2026-12-02
+# Today's Parlay Picks — 2026-12-03
 
 > ⚠️ **Just for fun.** AI-generated picks, not betting advice, no guarantees. Gamble responsibly — 1-800-GAMBLER.
 
-No tickets this morning. There is an NBA slate today (no NFL on a Wednesday), but I could not retrieve any current-day spreads, totals, player prop lines or injury reports. Searches returned only older seasons' lines, and the odds pages could not be fetched. Rather than guess numbers, I'm posting no picks. The evening run will try again.
+Slate: NFL Week 13 Thursday Night Football, Chiefs at Rams (8:15 PM ET), plus three NBA games: Wizards at Heat (7:30), Cavaliers at Bulls (8:00) and Jazz at Trail Blazers (10:00). NBA player props weren't posted on any page I could reach, so the NBA appears only as game lines. Combined odds multiply the listed prices and ignore correlation, so they are estimates. Lines are a morning snapshot and may move.
 
-Reported NBA slate (ET, sources disagree on a few games, so confirm): Grizzlies @ Pistons and Nuggets @ 76ers at 7:00, Hornets @ Celtics at 7:30, Lakers @ Pelicans, Magic @ Mavericks, Knicks @ Bucks, Nets @ Thunder, Pacers @ Hawks and Raptors @ Spurs at 8:00, Kings @ Suns at 9:00, Timberwolves @ Clippers at 10:30.
+**Ticket #1 — Conservative (3 legs, run-game volume + Cavs ML)** · est. **+457**
 
-## Evening Update (5:45 PM ET)
+- **Cavaliers (CLE):** Moneyline **CLE win** · -150 (FanDuel)
+- **Kenneth Walker III (KC):** Rushing Yards **Over 60.5** · -115
+- **Blake Corum (LAR):** Rush Attempts **Over 15.5** · -127
 
-Prop lines are posted now; full game spreads and totals still could not be retrieved, so every ticket below is player props only. Combined odds are naive estimates that multiply the listed prices and ignore correlation.
+Sportsbook isn't named for the two NFL legs in the source table.
 
-**Ticket #1 — Conservative (2 legs, volume overs)** · est. **+256**
+**Ticket #2 — Aggressive (4 legs, Chiefs/Rams props SGP)** · est. **+1329**
 
-- **Domantas Sabonis (SAC):** Assists **Over 4.5** · -102 (FanDuel)
-- **Zaccharie Risacher (ATL):** Points **Over 7.5** · -125 (Action Network listing)
+- **Kenneth Walker III (KC):** Rushing Yards **Over 60.5** · -115
+- **Travis Kelce (KC):** Receiving Yards **Over 48.5** · -115 (BetMGM)
+- **Kyren Williams (LAR):** Receiving Yards **Over 20.5** · -111
+- **Patrick Mahomes (KC):** Passing TDs **Over 1.5** · +115
 
-**Ticket #2 — Aggressive (4 legs, rebounds and assists)** · est. **+2066**
+**Ticket #3 — Aggressive Longshot (6 legs, ground-game and low-passing script)** · est. **+4070**
 
-- **Zach Edey (MEM):** Rebounds **Over 7.5** · +124 (FanDuel)
-- **Brandon Miller (CHA):** Rebounds **Over 4.5** · +120 (BetMGM)
-- **Aaron Gordon (DEN):** Rebounds **Over 5.5** · +122 (Kalshi)
-- **Domantas Sabonis (SAC):** Assists **Over 4.5** · -102 (FanDuel)
+- **Blake Corum (LAR):** Rush Attempts **Over 15.5** · -127
+- **Blake Corum (LAR):** Anytime TD **Yes** · -110
+- **Kenneth Walker III (KC):** Rushing Yards **Over 60.5** · -115
+- **Kenneth Walker III (KC):** Anytime TD **Yes** · -115
+- **Matthew Stafford (LAR):** Passing Yards **Under 211.5** · -115
+- **Patrick Mahomes (KC):** Passing Yards **Under 244.5** · -115
 
-Kalshi 45¢ converted to American odds.
+Stafford and Mahomes are priced from one table; sportsbook isn't named. The touchdown and yardage legs are positively correlated, so the real price should be shorter than the naive estimate.
 
-**Ticket #3 — Aggressive (4 legs, scoring)** · est. **+1641**
+**Ticket #4 — Aggressive (4 legs, NBA lines + two NFL props)** · est. **+1066**
 
-- **Luka Doncic (LAL):** Points **Over 34.5** · +113 (Kalshi)
-- **Aday Mara (OKC):** Points **Over 9.5** · +127 (Novig)
-- **Jalen Brunson (NYK):** Threes made **Over 2.5** · -125 (BetMGM)
-- **Brook Lopez (LAC):** Points **Over 10.5** · +100 (DraftKings)
+- **Cavaliers (CLE):** Moneyline **CLE win** · -150 (FanDuel)
+- **Wizards (WAS):** Spread **+10.5** · +100 (FanDuel)
+- **Kenneth Walker III (KC):** Rushing Yards **Over 60.5** · -115
+- **Travis Kelce (KC):** Receiving Yards **Over 48.5** · -115 (BetMGM)
 
-Kalshi 47¢ and Novig 44¢ converted to American odds.
+Another listing had Wizards +10.5 at -104, so shop the number.
 
-**Ticket #4 — Aggressive longshot (6 legs, mixed props)** · est. **+11500**
+## Analysis
 
-- **VJ Edgecombe (PHI):** Assists **Over 5.5** · +105 (Polymarket)
-- **Collin Gillespie (PHX):** Threes made **Over 2.5** · +125 (theScore Bet)
-- **Bones Hyland (MIN):** Threes made **Over 2.5** · +120 (theScore Bet)
-- **Jayson Tatum (BOS):** Points **Under 24.5** · +122 (Kalshi)
-- **Aday Mara (OKC):** Points **Over 9.5** · +127 (Novig)
-- **Cam Spencer (MEM):** Assists **Under 4.5** · +128 (FanDuel)
+### Ticket #1 — Conservative
 
-Polymarket 48¢ and Kalshi 45¢ converted to American odds. Edgecombe's source line is "6 assists" (i.e. 6+), so the leg is Over 5.5.
+- **Cavaliers ML:** Dimers' model gives Cleveland about a 63–66% win probability, which beats the -150 break-even of 60%. Chicago is the weaker side on the model's read. Risk: no injury report was retrievable, so check for late Cavs scratches.
+- **Walker rushing yards:** Walker returns from a three-game groin absence after a full practice. At 60.5 he is priced as the lead back. Kansas City is a slight favorite, which supports a run-heavy closing script. Risk: a snap limit in his first game back, with Emmett Johnson (21.5 line) taking carries.
+- **Corum rush attempts:** Kyren Williams is dealing with turf toe and has seen reduced snaps. That pushes carries to Corum (rush yards line 71.5, attempts 15.5). The Rams also have wide receiver injuries (Nacua reported out for the season, Adams on IR), so the offense leans on the run.
+- **Correlation check:** The legs don't conflict. Walker and Corum overs both need a competitive game with real rushing volume. Confidence **6/10**.
 
-### Analysis
+### Ticket #2 — Aggressive props SGP
 
-**Ticket #1 (Conservative), confidence 6/10.** Sabonis: FanDuel's case is a 5.2 assists per game average for Sacramento this season against a 4.5 line, and Dimers' model also likes the over (51.5%). Risacher: Action Network notes he has started the last five games at roughly 25 to 26 minutes. Opponent rank data was not retrieved. The legs are in different games, so there is no negative correlation. Risk: both are near coin flips at short prices, and a minutes cut in a blowout hurts both.
+- **Walker rush yards and Kelce receiving yards:** Both are the featured Chiefs skill players this week. Kelce's line fell from 50.5 to 48.5, which suggests the market sees a lower floor given his back, calf and ankle issues. Check his status before kickoff.
+- **Kyren Williams receiving yards:** The Rams' receiving corps is thin (Nacua and Adams out), so backs get checkdowns. His line is 18.5–20.5 depending on book (DraftKings 18.5 at -108). The risk is the turf toe cutting his snaps.
+- **Mahomes 2+ passing TDs:** Plus money at +115 for a quarterback who projects around 1.6 TDs. It correlates with the Kelce leg.
+- **Correlation check:** Walker's rushing volume and Mahomes' TD count pull in slightly different directions, since a Chiefs rushing script means fewer passes. The Kelce and Mahomes legs support each other. Confidence **4/10**.
 
-**Ticket #2 (Aggressive), confidence 4/10.** Edey (Dimers projection 8.0 vs 7.5; FanDuel +124), Miller (4.8 vs 4.5) and Gordon (5.5 vs 5.5, thin edge) are rebound overs with small modeled edges. Gordon was reported as cleared to return, and Denver's Christian Braun is questionable, so check status before tip. The Gordon edge is the weakest on the card. Four separate games, so legs are independent. Risk: each leg is roughly 50%, so hit rate is low.
+### Ticket #3 — Longshot ground game
 
-**Ticket #3 (Aggressive), confidence 4/10.** Doncic: Dimers projects 35.8 vs a 34.5 line. Mara: averages 10 points and 12.5 over his last 10, reaching double figures in each, facing Brooklyn. Brunson: averages about 2.7 threes, but he has made only one or two in each of his last five games, so this is the shakiest leg. Lopez: FTN Fantasy projects 14.28 points against a 10.5 line, and Minnesota is shorthanded (Edwards out), which should help the Clippers. Risk: Doncic's number requires a high-usage night, and a blowout cuts minutes.
+- **Corum and Walker legs:** Both backs have the highest anytime TD prices on their teams (Corum -110, Walker -115), which reflects goal-line work. Attempts and yards overs reinforce each other.
+- **Stafford under 211.5 and Mahomes under 244.5:** A low-passing script matches the run-volume legs. Rams receiving injuries make Stafford's under the more natural of the two. SI also fades Mahomes (under 247.5 at -112).
+- **Correlation check:** The legs correlate positively, which helps. The weak spot is that one team could build a big lead and force the other to throw. Walker and Corum are rival-team backs, so a blowout hurts one leg regardless. Confidence **2/10**. This is a lottery ticket.
 
-**Ticket #4 (Longshot), confidence 2/10.** Edgecombe: about 6.3 assists over his last 10 and at least six in eight of them, with 30+ minutes. Gillespie and Hyland: Dimers models both threes overs as about 50% at plus money. Tatum under: Dimers projects 23.7 vs 24.5. Spencer under: projects 4.4 vs 4.5. Mara reuses Ticket #3's reasoning. The Tatum under and Spencer under are the thin ones. Treat this as a lottery ticket.
+### Ticket #4 — Mixed
 
-**Philadelphia/Denver note:** Reports list Embiid, Jaylen Brown and several others out for the 76ers. Sources conflict on LeBron James (doubtful vs game-time decision) and which team he is listed with, so I avoided any leg that depends on it.
+- **Cavaliers ML + Wizards +10.5:** The two NBA legs are independent games. The Heat are the model favorite (78%) and -10.5 is a big number for a division-level opponent. +10.5 on a road underdog also gives cushion for garbage-time scoring. Risk: Miami's -490 price means a blowout is plausible.
+- **Walker and Kelce:** Same reasoning as above.
+- **Correlation check:** No negative correlations. Confidence **4/10**.
 
-**Injury/status changes:**
-- Morning had no tickets, so no morning legs are affected.
-- Timberwolves: Anthony Edwards is out (knee), and LaMelo Ball is unlikely to play; Hyland's leg assumes extra guard minutes.
-- Nuggets: Christian Braun is questionable (illness); Gordon was reported cleared.
+## Notes and limits
 
-Sources:
-- [NBA Games Today, December 2, 2026: Schedule and TV](https://thesportscast.net/2026/12/02/nba-games-today-december-2-2026-schedule-tv/)
-- [Television and radio, December 2, 2026 (Star-Advertiser)](https://www.staradvertiser.com/2026/12/02/sports/television-and-radio-december-2-2026/)
-- [NBA Schedule - 2026 Season (ESPN)](https://www.espn.com/nba/schedule)
-- [Dimers: NBA player props 12/2/2026](https://www.dimers.com/nba/news/nba-player-props-12-02-2026-ac)
-- [Sports Betting Dime: best prop picks for December 2](https://www.sportsbettingdime.com/news/nba/best-prop-picks-for-december-2/)
-- [FTN Fantasy: best NBA player props, December 2](https://ftnfantasy.com/nba/best-nba-player-prop-bets-today-december-2-2026)
-- [Action Network: NBA player prop picks, Wednesday December 2](https://www.actionnetwork.com/nba/nba-player-prop-picks-3-bets-for-wednesday-december-2)
-- [FanDuel Research: NBA props, Wednesday Dec. 2](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
-- [Athlon: Nuggets vs 76ers injury report, December 2, 2026](https://athlonsports.com/nba/philadelphia-76ers/denver-nuggets-vs-philadelphia-76ers-injury-report-december-2-2026)
+- Spread for the Chiefs-Rams game appeared as -1.5 in one place and -2.5 in another. Total was 44.5 at opening.
+- Nacua is reported out (knee) and Adams is on IR. Williams' status was reported as both questionable and expected to play.
+- Several odds sites (FanDuel, BettingPros, Athlon) could not be fetched from this environment, so NBA injuries and props were not available.
 
 Parlays are high-variance and nothing here is guaranteed.
+
+Sources:
+- [SI: Week 13 opening odds](https://www.si.com/betting/nfl-week-13-opening-odds-for-every-game-chiefs-texans-seahawks-favored-in-primetime-bears-favored-vs-jags-2026)
+- [SI: Chiefs vs Rams prop bets](https://www.si.com/betting/chiefs-vs-rams-best-nfl-prop-bets-for-thursday-night-football-in-week-13-fade-patrick-mahomes-2026)
+- [Sportsbetting Dime: Chiefs vs Rams TD picks and props](https://www.sportsbettingdime.com/news/nfl/chiefs-vs-rams-touchdown-picks-player-props-bet-tnf/)
+- [Covers: Chiefs vs Rams prop picks](https://www.covers.com/nfl/chiefs-vs-rams-props-best-bets-week-13-2026)
+- [Dimers: NBA best bets 12/3/2026](https://www.dimers.com/nba/news/nba-best-bets-12-03-2026-ac)
+- [FanDuel Research: NBA predictions 12/3/2026](https://fanduel.com/research/nba-predictions-odds-12-3-2026)
