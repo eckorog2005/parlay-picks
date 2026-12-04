@@ -71,6 +71,37 @@ Five of the six prices are assumed.
 
 - It combines the strongest prop legs from Tickets #2 and #3 and the Spurs ML across both games. The legs are independent, so the combined hit rate is low even though each leg looks sound. It needs LeBron and Wembanyama both to play and both to clear their lines, plus a Spurs win.
 
+## Evening Update (5:45 PM ET)
+
+Re-check at 5:34 PM ET: lines are barely moved. 76ers -1.5 (ML 76ers -110, Hawks -102), total 226.5. Spurs -8.5 (ML Spurs -327, Mavericks +270), total 224.5. No new prop prices were posted in the pages I could reach, so every prop price below is still an assumed -115 and spread/total legs are assumed -110. Two preview sites (Sportsmole, ClutchPoints) were unreachable from this session, so I could not refresh injury statuses beyond what the CBS pages show.
+
+**Ticket #5 — Aggressive (4 legs, two-game spreads + Maxey + total)** · est. **+1201**
+
+- **76ers (PHI):** Spread **PHI -1.5** · about -110 (assumed)
+- **Tyrese Maxey (PHI):** Points **Over 22.5** · about -115 (assumed)
+- **76ers-Hawks:** Game total **Over 226.5** · about -110 (assumed)
+- **Spurs (SA):** Spread **SA -8.5** · about -110 (assumed)
+
+All four prices are assumed. This swaps the morning moneylines for spreads.
+
+**Ticket #6 — Aggressive (5 legs, two-game props longshot)** · est. **+2235**
+
+- **Victor Wembanyama (SA):** Points **Over 30.5** · about -115 (assumed)
+- **Cooper Flagg (DAL):** Assists **Over 6.5** · about -115 (assumed)
+- **Jalen Johnson (ATL):** Rebounds **Over 8.5** · about -115 (assumed)
+- **LeBron James (PHI):** Points **Over 18.5** · about -115 (assumed)
+- **Spurs (SA):** Spread **SA -8.5** · about -110 (assumed)
+
+All five prices are assumed.
+
+### Evening analysis
+
+**Ticket #5 (confidence 4/10).** Philadelphia is a slight favorite with Jaylen Brown out, which pushes Maxey's scoring load up (23.2 ppg over his last five). SportsLine projects 236 combined points for 76ers-Hawks, so the Over and a Maxey Over move together. The Spurs -8.5 leg is in a separate game and independent. Risk: a one-point 76ers win still covers -1.5, but a Hawks win kills the ticket, and Embiid's foot status can shift usage away from Maxey.
+
+**Ticket #6 (confidence 2/10).** Every leg is a usage-based prop already justified in the morning analysis. Using the Spurs -8.5 spread instead of the moneyline pays more but needs a real margin, and a blowout trims Wembanyama's fourth-quarter minutes, which works against his 30.5 points. LeBron's back issue is the biggest unknown. Treat this as a lottery ticket.
+
+**Injury/status changes:** No new changes found for the morning legs. Brown remains out for Philadelphia. LeBron, Embiid and Wembanyama statuses could not be re-confirmed this evening, so check them before tip.
+
 ## Sources:
 
 - [SI: 76ers vs. Hawks prediction, odds and best prop bets](https://www.si.com/betting/76ers-vs-hawks-prediction-odds-and-best-prop-bets-for-nba-cup-quarterfinals-01m8zd6kyzqt)
