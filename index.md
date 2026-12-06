@@ -2,76 +2,82 @@
 title: Parlay Picks
 ---
 
-# Today's Parlay Picks — 2026-12-05
+# Today's Parlay Picks — 2026-12-06
 
 > ⚠️ **Just for fun.** AI-generated picks, not betting advice, no guarantees. Gamble responsibly — 1-800-GAMBLER.
 
-Slate: no NFL games today (Saturday). Two NBA Cup quarterfinals: Celtics at Pistons (7:30 PM ET) and Grizzlies at Trail Blazers (10:00 PM ET). This is a morning snapshot built from a few preview articles. Only Celtics -5.5 and a 207.5 total were found for a spread or total, and no Grizzlies-Blazers line was found. Prop prices come from Dimers (BetRivers or Kalshi) and SI/BettingPros (DraftKings). Kalshi cents prices are converted to American odds, and the Celtics spread is assumed at -110. Injury status was not confirmed from an official report. Combined odds multiply leg prices and ignore correlation, so treat them as rough.
+Slate: NFL Week 13 Sunday (13 games) plus 7 NBA games (Suns-Rockets 3:30 PM ET, Bucks-Jazz 5:00, Magic-Cavaliers 6:00, Wizards-Knicks 6:00, Lakers-Thunder 7:00, Clippers-Timberwolves 7:00, Kings-Nuggets 9:00). This is a morning run, so only props already posted were used. Game lines come from Fox Sports (bet365, as of Dec. 4). Prop lines come from Dimers, SI and other previews; Kalshi cents prices are converted to American odds. Official injury reports were not confirmed, so check late scratches before betting. Combined odds multiply leg prices and ignore correlation, so treat them as rough.
 
-**Ticket #1 — Conservative (2 legs, Celtics cover + White points)** · est. **+243**
+**Ticket #1 — Conservative (3 legs, NFL moneyline favorites)** · est. **+129**
 
-- **Celtics (BOS):** Spread **BOS -5.5** · -110 (DraftKings, price assumed)
-- **Derrick White (BOS):** Points **Over 11.5** · -126 (DraftKings)
+- **Packers (GB):** Moneyline **GB win** · -275 (bet365)
+- **Lions (DET):** Moneyline **DET win** · -245 (bet365)
+- **Bills (BUF):** Moneyline **BUF win** · -525 (bet365)
 
-**Ticket #2 — Aggressive (4 legs, Grizzlies-Blazers backcourt and rim props SGP)** · est. **+1960**
+**Ticket #2 — Aggressive (4 legs, NBA multi-game props)** · est. **+1939**
 
-- **Ja Morant (MEM):** Assists **Over 6.5** · +117 (BetRivers)
-- **Ja Morant (MEM):** Points **Over 19.5** · +113 (Kalshi)
-- **Jrue Holiday (POR):** Points **Over 14.5** · +117 (Kalshi)
-- **Donovan Clingan (POR):** Double-double **Yes** · +105 (DraftKings)
+- **Karl-Anthony Towns (NYK):** Assists **Over 4.5** · +118 (BetRivers)
+- **Isaiah Hartenstein (OKC):** Assists **Over 3.5** · +110 (BetRivers)
+- **Brice Sensabaugh (UTA):** Points **Over 15.5** · -104 (FanDuel)
+- **Miles Bridges (PHX):** Points **Over 14.5** · +127 (Kalshi)
 
-Kalshi prices of 47¢ and 46¢ were converted to American odds.
+Kalshi 44¢ converted to American odds. Prop prices may have moved since posting.
 
-**Ticket #3 — Aggressive (4 legs, Celtics-Pistons plus Morant multi-game props)** · est. **+1730**
+**Ticket #3 — Aggressive (4 legs, NBA props, Rockets-Suns SGP plus two games)** · est. **+2083**
 
-- **Jayson Tatum (BOS):** Rebounds **Over 8.5** · +119 (DraftKings)
-- **Derrick White (BOS):** Points **Over 11.5** · -126 (DraftKings)
-- **John Collins (DET):** Rebounds **Over 5.5** · +115 (BetRivers)
-- **Ja Morant (MEM):** Assists **Over 6.5** · +117 (BetRivers)
+- **Kevin Durant (HOU):** Assists **Over 3.5** · -106
+- **Devin Booker (PHX):** Assists **Over 5.5** · +133 (Kalshi)
+- **Darius Garland (LAC):** Points **Over 19.5** · +117 (Kalshi)
+- **DeMar DeRozan (SAC):** Points **Over 9.5** · +122 (Kalshi)
 
-**Ticket #4 — Aggressive longshot (6 legs, multi-game props plus Celtics side)** · est. **+8000**
+Kalshi cents prices (43¢, 46¢, 45¢) converted to American odds. The Durant book was not named in the source.
 
-- **Celtics (BOS):** Spread **BOS -5.5** · -110 (DraftKings, price assumed)
-- **Jayson Tatum (BOS):** Rebounds **Over 8.5** · +119 (DraftKings)
-- **Derrick White (BOS):** Points **Over 11.5** · -126 (DraftKings)
-- **John Collins (DET):** Rebounds **Over 5.5** · +115 (BetRivers)
-- **Ja Morant (MEM):** Assists **Over 6.5** · +117 (BetRivers)
-- **Zach Edey (MEM):** Rebounds **Over 7.5** · +133 (Kalshi)
+**Ticket #4 — Aggressive longshot (6 legs, NFL touchdown and passing props)** · est. **+6120**
 
-Kalshi's 43¢ price on Edey was converted to American odds.
+- **Jahmyr Gibbs (DET):** Anytime TD **Yes** · -400
+- **Bijan Robinson (ATL):** Anytime TD **Yes** · -203
+- **Khalil Shakir (BUF):** Anytime TD **Yes** · +230
+- **Chris Olave (NO):** Anytime TD **Yes** · +230
+- **Josh Allen (BUF):** Anytime TD **Yes** · -152
+- **Jordan Love (GB):** Passing Yards **Under 262.5** · -114
+
+TD prices come from different outlets and books, and the books were not named.
 
 ## Analysis
 
-### Ticket #1 — Conservative (confidence 6/10)
+### Ticket #1 — Conservative
+- **Packers -275 at Saints:** Green Bay is a 5.5-point road favorite against a Saints team with a 43.5 total. The lower total favors a controlled script.
+- **Lions -245 at Falcons:** Detroit is -4.5 in a 54.5-total game. This is the shakiest leg because the Falcons keep it close in a shootout.
+- **Bills -525 at Patriots:** Buffalo is -8.5 in a 43.5 total. The big spread suggests the market sees a clear gap.
+- **Risk and correlation:** The legs are independent games, so there is no negative correlation. Three heavy favorites still compound upset risk. Confidence 6/10.
 
-- **Celtics -5.5:** Dimers gives Boston a 65.8% win probability. Cade Cunningham has reportedly been sitting with a knee problem, which would hurt Detroit's offense. Status was not confirmed from an official report.
-- **White over 11.5 points:** SI backs it at -126. White gets steady shot volume as a Celtics guard, and a Boston lead keeps him on the floor.
-- **Correlation:** Both legs are positive. Risk: a Boston blowout trims starter minutes, and White's points are not guaranteed even in a win. Cunningham's status is unconfirmed.
+### Ticket #2 — NBA multi-game props
+- **Towns assists over 4.5 (Wizards at Knicks):** Dimers' model gives 53.5% (7.6% edge). The Knicks are about 77% favorites per Dimers, which suggests a comfortable game flow.
+- **Hartenstein assists over 3.5 (Lakers at Thunder):** Dimers gives 54.5% (6.9% edge) at plus money. A playmaking big is a stable assist source.
+- **Sensabaugh points over 15.5 (Bucks at Jazz):** Dimers gives 56.0% (5.0% edge). The Jazz are favored at home, which should keep him on the floor.
+- **Bridges points over 14.5 (Suns at Rockets):** Dimers gives 10.0% edge. The risk is a Rockets blowout trimming minutes.
+- **Risk:** No two legs share a game, so correlation is minimal. Each leg is only a modest-edge coin flip, so four of them rarely cash. Confidence 4/10.
 
-### Ticket #2 — Aggressive SGP (confidence 4/10)
+### Ticket #3 — Rockets-Suns SGP plus two games
+- **Durant assists over 3.5 and Booker assists over 5.5 (Suns at Rockets):** Dimers lists Durant at 56.7% and projects Booker at 5.9 assists, a 9.7% edge. Both lean on ball movement, so they correlate positively. A Rockets blowout is the shared risk.
+- **Garland points over 19.5 (Clippers at Timberwolves):** Dimers gives 52.0% (6.3% edge).
+- **DeRozan points over 9.5 (Kings at Nuggets):** Dimers gives 52.4% (7.8% edge), a low line for a primary scorer.
+- **Risk:** Late scratches are the main threat. Confidence 4/10.
 
-- **Morant over 6.5 assists and over 19.5 points:** Dimers projects 7.1 assists and 21.3 points, a 7.1% edge on each. Both overs need him to dominate the ball.
-- **Holiday over 14.5 points:** Dimers projects 15.7, a 7.0% edge. The Blazers are the favorite at 61.3%, so he should see steady minutes.
-- **Clingan double-double:** SI notes he is averaging 11.5 points and 11.5 rebounds over 22 games, so the double-double is close to a coin flip.
-- **Correlation:** A high-possession, high-total game helps all four legs. A Portland rout could trim Morant's minutes and hurt both of his overs. Morant's points and assists overs are positively correlated but not independent, so +1960 overstates the payout.
-
-### Ticket #3 — Aggressive multi-game props (confidence 4/10)
-
-- **Tatum over 8.5 rebounds:** BettingPros backs the 9+ rebound line at +119. Dimers has him under 5.5 assists, which suggests a rebound-heavy role.
-- **White over 11.5 points:** same case as Ticket #1.
-- **Collins over 5.5 rebounds:** Dimers projects 5.9, a 5.6% edge.
-- **Morant over 6.5 assists:** same case as Ticket #2. The legs span both games, so there is little correlation to worry about.
-
-### Ticket #4 — Longshot (confidence 2/10)
-
-- **Legs:** most are the same as Ticket #3, plus Celtics -5.5 and Edey over 7.5 rebounds (Dimers projects 7.2 against the 7.5 line, a 5.4% edge but still under the line).
-- **Correlation:** Boston covering fits Tatum's and White's overs, but a blowout puts both at risk of lost minutes. Edey's leg is the weakest, since the projection sits below the line.
-- **Risk:** six legs with little room for error. Treat it as a lottery ticket.
-
-Parlays are high-variance and nothing here is guaranteed.
+### Ticket #4 — NFL longshot
+- **Gibbs and Bijan anytime TD:** Both are the top rushing options in a 54.5 total, the highest of the slate, so they correlate with each other. The prices are short.
+- **Shakir and Allen anytime TD (Bills at Patriots):** Buffalo's -8.5 spread implies several scoring drives. Allen's goal-line rushing makes him a TD threat.
+- **Olave anytime TD (Packers at Saints):** The Saints are 5.5-point underdogs with a 43.5 total, so they likely trail and throw. Olave is the featured Saints receiver in previews at +230.
+- **Love under 262.5 (Packers at Saints):** A Packers lead should mean a run-heavy second half. It partly conflicts with a Saints-trailing script only if the game stays close.
+- **Risk:** Six legs where any one miss ends it. Confidence 2/10.
 
 Sources:
-- [Dimers NBA player props 12/5/2026](https://www.dimers.com/nba/news/nba-player-props-12-05-2026-ac)
-- [SI best NBA prop bets today (White, Clingan)](https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-derrick-white-donovan-clingan-01m91spnd0pw)
-- [BettingPros Celtics vs. Pistons props](https://www.bettingpros.com/articles/best-celtics-vs-pistons-nba-props-picks-saturday-december-5-2026/) (seen only as a search summary; the page could not be fetched)
-- [Lineups.com Isaiah Joe and Cedric Coward props](https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/) (seen only as a search summary; the page could not be fetched)
+- [Fox Sports — 2026 NFL Week 13 odds](https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games)
+- [Covers — Week 13 opening lines](https://www.covers.com/nfl/week-13-odds-opening-lines-2026)
+- [CBS Sports — Week 13 NFL odds](https://www.cbssports.com/betting/news/week-13-nfl-betting-lines-odds-spreads-totals/)
+- [Dimers — NBA player props 12/06/2026](https://www.dimers.com/nba/news/nba-player-props-12-06-2026-ac)
+- [SI — Packers vs. Saints props](https://www.si.com/betting/packers-vs-saints-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8z6v3nc1a)
+- [SI — Lions vs. Falcons props](https://www.si.com/betting/lions-vs-falcons-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-01m8zfq13548)
+- [Action Network — Week 13 anytime TD props](https://www.actionnetwork.com/nfl/nfl-anytime-touchdown-scorer-props-sunday-week-13-picks)
+
+Parlays are high-variance and nothing here is guaranteed.
