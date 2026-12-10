@@ -95,6 +95,46 @@ I only had lines, totals, injury reports and ESPN/Action Network data this run. 
 
 Parlays are high-variance and nothing here is guaranteed.
 
+## Evening Update (5:35 PM ET)
+
+Fresh tickets from the Covers/Polymarket prop board. Covers lists a "play to" probability instead of American odds, so I converted each cap to American odds. Real prices may be slightly longer. Action Network props were blocked this run, so I did not re-check those lines.
+
+**Ticket #6 — Conservative (2 legs, high-usage scorers)** · est. **+156**
+
+- **Tyrese Haliburton (IND):** Points **Over 14.5** · -163 (Polymarket via Covers)
+- **Donovan Mitchell (CLE):** Points **Over 24.5** · -170 (Polymarket via Covers)
+
+**Ticket #7 — Aggressive (4 legs, star points and threes props)** · est. **+706**
+
+- **Shai Gilgeous-Alexander (OKC):** Points **Over 29.5** (30+) · -163 (Polymarket via Covers)
+- **Karl-Anthony Towns (NYK):** Points + Rebounds + Assists **Over 34.5** (35+) · -186 (Polymarket via Covers)
+- **Coby White (CHA):** Threes **Over 2.5** (3+) · +122 (Polymarket via Covers)
+- **Miles Bridges (PHX):** Threes **Over 1.5** (2+) · +79 (Polymarket via Covers)
+
+**Ticket #8 — Aggressive (6 legs, longshot prop ladder)** · est. **+3862**
+
+- **AJ Dybantsa (WSH):** Points **Over 19.5** · +85 (Polymarket via Covers)
+- **Kyle Kuzma (MIL):** Points **Over 11.5** · -144 (Polymarket via Covers)
+- **Jakob Poeltl (TOR):** Points **Over 10.5** · -127 (Polymarket via Covers)
+- **Brook Lopez (LAC):** Points **Over 9.5** (10+) · -144 (Polymarket via Covers)
+- **Ace Bailey (UTA):** Rebounds **Over 5.5** (6+) · -104 (Polymarket via Covers)
+- **Nikola Jokic (DEN):** Triple-Double **Yes** · +113 (Polymarket via Covers)
+
+Combined odds are my own calculation from the converted prices, assuming independent legs.
+
+### Evening analysis
+
+- **Ticket #6 (confidence 6/10):** IND is a 5.5-point favorite at WSH with a 233.5 total, and Furphy, Sheppard and Jackson are out, so Haliburton's minutes and shots should hold. CLE is missing Mobley, which keeps Mitchell's scoring load high at MIA. Risk: a blowout in IND's favor could cut Haliburton's fourth quarter. MIA is a 1.5-point favorite, so Mitchell's game should stay close. I did not retrieve defensive rankings.
+- **Ticket #7 (confidence 4/10):** SGA carries OKC with J. Williams, Holmgren, Wallace and J. Williams out, and OKC is -3.5 at PHX. Towns gets more touches with Anunoby and Clarkson out for NYK, but he is at CHA where the total is only 207.5. White's 3+ threes with Knueppel out for CHA is a volume play. Bridges at 2+ threes is the safest of the plus-money legs. Risk: a slow game at CHA hurts both Towns and White.
+- **Ticket #8 (confidence 2/10):** Lottery ticket, small stake. Dybantsa is listed Day-To-Day, so confirm he plays. Jokic's triple-double needs DEN at GS to stay competitive (DEN -1.5, 232.5 total). Lopez and Bailey depend on a rotation spot. Bailey's UTA is missing Markkanen and Jackson Jr., which helps his rebounds. Kuzma and Poeltl benefit from TOR being a 6.5-point road favorite at MIL only if the game stays on pace; MIL is missing Turner and Trent.
+
+**Injury/status changes**
+
+- Lines moved since this morning: ORL is now -9.5 (was -8.5), CHI @ ORL total 221.5; NYK is -4.5 at CHA, total 207.5.
+- Banchero, Mobley, Doncic, Lillard, Holiday and Sharpe are still out. No morning leg was ruled out in the ESPN feed.
+- P.J. Washington (DAL, Ticket #3 context) and Knecht (NYK) are Day-To-Day. Giannis (MIA) is Day-To-Day.
+- Morning prop prices were not re-checked because the Action Network host was blocked this run.
+
 Sources:
 - [ESPN NBA scoreboard API](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210)
 - [ESPN NFL scoreboard API](https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261210)
@@ -102,3 +142,4 @@ Sources:
 - [ESPN NFL injuries](https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries)
 - [Action Network NBA props](https://www.actionnetwork.com/nba/props)
 - [Action Network NFL props](https://www.actionnetwork.com/nfl/props)
+- [Covers NBA player props (Polymarket)](https://www.covers.com/nba/player-props-dec-10-2026)
