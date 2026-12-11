@@ -67,9 +67,42 @@ Combined odds are a straight multiplication of the leg prices, so a book will li
 
 Parlays are high-variance and nothing here is guaranteed.
 
+## Evening Update (5:35 PM ET)
+
+Evening recheck: no new prop lines were posted on any page I could reach, and no Friday injury update for Wembanyama or Harper was found, so both remain questionable as of the morning reports. The only lines available are still the DraftKings game lines plus Wembanyama points and Tatum threes. Instead of inventing props, the two new tickets below flip the game-total side to the Under and reshuffle the same verified legs. They overlap heavily with the morning tickets on the two props, so treat them as variations, not new diversification. Verify lines and statuses before tip (8:00 PM ET).
+
+**Ticket #4 — Aggressive (4 legs, Spurs grind-it-out win)** · est. **+1021**
+
+- **Spurs (SA):** Moneyline **SA win** · -130 (DraftKings)
+- **Spurs vs Celtics:** Game Total **Under 213.5** · -106 (DraftKings)
+- **Victor Wembanyama (SA):** Points **Over 30.5** · -110 (DraftKings)
+- **Jayson Tatum (BOS):** Made Threes **Over 2.5** · -141 (DraftKings)
+
+Combined odds are a straight multiplication of the leg prices, so a book will likely offer less.
+
+**Ticket #5 — Aggressive (4 legs, Celtics keep it close, Under)** · est. **+1085**
+
+- **Celtics (BOS):** Spread **BOS +2.5** · -115 (DraftKings)
+- **Spurs vs Celtics:** Game Total **Under 213.5** · -106 (DraftKings)
+- **Victor Wembanyama (SA):** Points **Over 30.5** · -110 (DraftKings)
+- **Jayson Tatum (BOS):** Made Threes **Over 2.5** · -141 (DraftKings)
+
+Combined odds are a straight multiplication of the leg prices, so a book will likely offer less.
+
+### Evening analysis
+
+- **Under 213.5 (-106):** The morning tickets leaned Over. The total is shaky across sources (210.5 to 220.5 reported), and the Spurs are missing four rotation players (Johnson, Harris, Kornet, Quaintance) with Harper questionable, which could shorten the bench and slow the game. A slower finals game fits the Under.
+- **Wembanyama Over 30.5 (-110):** He has scored 30+ in four straight and took 45 shots over the last two Cup games. Heavy usage works with an Under because his points can come on a slower, half-court game.
+- **Tatum Over 2.5 threes (-141):** He averages 2.8 made threes, and Boston leads the league in threes. This is the least Under-friendly leg, because Tatum making threes pushes the total up.
+- **Spurs ML (-130) in Ticket #4:** Same thin-edge case as the morning. Spurs have the No. 2 offense but the injury list is long.
+- **Celtics +2.5 (-115) in Ticket #5:** Boston has no injury designations. It wins if Boston wins or loses by 1 or 2, which pairs well with a tight, low-scoring game.
+- **Correlation check:** Wembanyama Over and Tatum Over versus Under 213.5 is a mild negative. Both scorers hitting in a game that stays under needs efficient stars and few other points. Mitigation: neither prop needs a blowout, only star usage. Ticket #5 is more internally consistent (close game, Under).
+- **Risk:** Ticket #4 confidence **3/10**, Ticket #5 confidence **3/10**. Wembanyama's knee contusion is the shared single point of failure.
+
 Sources:
 - [SI: Spurs vs. Celtics prediction, odds and best prop bets for NBA Cup Championship](https://www.si.com/betting/spurs-vs-celtics-prediction-odds-and-best-prop-bets-for-nba-cup-championship-2026)
 - [CBS Sports NBA odds (Dec 11 slate)](https://www.cbssports.com/nba/odds/)
 - [SI: Spurs vs Celtics opening odds preview](https://www.si.com/betting/spurs-vs-celtics-opening-odds-preview-for-nba-cup-championship-game-san-antonio-favored)
 - [Yahoo Sports: Spurs injury report for NBA Cup final](https://sports.yahoo.com/nba/articles/spurs-injury-report-6-players-190425017.html)
 - [Complex: NFL Week 14 odds](https://www.complex.com/bets/a/matt-burke/nfl-week-14-odds)
+- [Yardbarker: Spurs hit another Cup final but Harper's ankle looms](https://www.yardbarker.com/nba/articles/spurs_hit_another_cup_final_but_harpers_ankle_looms/s1_17812_44689177)
