@@ -58,9 +58,24 @@ Odds are a straight multiplication of the leg prices; same-game legs are correla
 
 Parlays are high-variance and nothing here is guaranteed.
 
+## Evening Update (5:34 PM ET)
+
+No new tickets this evening. No NBA lines or props were posted for Nets at Pistons, and no new NFL prop lines could be retrieved, so there was nothing to price fresh tickets with. I won't guess at numbers.
+
+**Injury/status changes:**
+
+- Parker Washington (JAX) is still out for a third straight game, which supports the Josh Cameron receiving yards leg (Tickets #1, #2, #4).
+- Rico Dowdle (PIT) is questionable (concussion/illness). It doesn't touch any morning leg directly, but a Dowdle absence could push more work onto the Steelers' passing game.
+- Brenton Strange (JAX TE) was cleared after practice. Bhayshul Tuten (JAX RB) is trending toward playing.
+- Steelers defenders Jack Sawyer and Brandin Echols are out.
+- FanDuel now shows Jaguars -6.5 (-110), moneyline JAX -310 / PIT +250, and a total of 40.5 (Under -115). Ticket #4's Under 38.5 was priced at the morning number, so it is worth less now. Re-price it before using it.
+- Official inactives post about 90 minutes before the 8:15 PM ET kickoff. Check them before betting.
+
 **Sources:**
 
 - [Covers: Steelers vs Jaguars picks and odds](https://www.covers.com/nfl/steelers-vs-jaguars-picks-odds-dec-14-2026)
 - [Covers: Steelers vs Jaguars prop picks](https://www.covers.com/nfl/steelers-vs-jaguars-props-best-bets-week-14-2026)
 - [SI: Steelers vs Jaguars best prop bets](https://www.si.com/betting/steelers-vs-jaguars-best-nfl-prop-bets-for-monday-night-football-in-week-14-bet-on-dk-metcalf-2026)
 - [Sportbusy: Nets at Pistons game page](https://www.sportbusy.com/games/nba/14330375-brooklyn-nets-at-detroit-pistons-2026-12-14/)
+- [Rotowire: Steelers vs Jaguars game page](https://www.rotowire.com/betting/nfl/game.php?id=2978816)
+- [SI: Steelers vs Jaguars prediction, odds and injuries](https://www.si.com/betting/steelers-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m9bvv8c34v)
