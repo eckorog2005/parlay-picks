@@ -68,6 +68,49 @@ Kalshi prediction-market prices in cents were converted to American odds and ign
 - **Thompson steals & Duren PRA:** Houston winning helps Thompson's defensive volume. Duren is the separate game's high-usage anchor.
 - **Risk & Correlation:** Blowouts help the moneylines but can cut starters' minutes in the fourth quarter, which hurts the Thompson steals leg. **Confidence 5/10.**
 
+## Evening Update (5:34 PM ET)
+
+Injury/status changes:
+
+- **Jalen Duren (DET):** now a game-time decision (ankle). He is in Tickets #2, #3 and #4, so those are at risk; skip or swap them if he is ruled out. Cade Cunningham is out until at least Dec 27, so Duren carries a big role if he plays.
+- **Tyrese Haliburton (IND):** now a game-time decision (calf), which puts his Ticket #2 assists leg at risk.
+- **Alperen Sengun (HOU):** game-time decision (illness), which matters for the Rockets ML in Ticket #4.
+- **Isaiah Hartenstein (OKC):** game-time decision (back), a small risk for the Thunder ML in Ticket #4.
+- **Derrick White (BOS)** is out (rest) and **Miles McBride (NY)** is out (groin); neither changes the moneyline legs much, but both are worth knowing.
+
+**Ticket #5 — Aggressive (4 legs, multi-game props avoiding injury-flagged players)** · est. **+3300**
+
+- **J. Wells (MEM):** Points + Rebounds **Over 12.5** · -104 (CBS)
+- **Alex Sarr (WAS):** Points **Over 9.5** · +133 (Kalshi, 43¢)
+- **Dylan Harper (SA):** Rebounds **Over 5.5** · +186 (Kalshi, 35¢)
+- **RJ Barrett (TOR):** Rebounds **Over 5.5** · +163 (Kalshi, 38¢)
+
+Kalshi prediction-market prices in cents were converted to American odds and ignore fees; a sportsbook may price these differently. CBS lists the player only as "J. Wells", so confirm which Memphis player it is before betting.
+
+**Ticket #6 — Aggressive (5 legs, Knicks and Raptors plus props)** · est. **+2900**
+
+- **Josh Hart (NY):** Steals **Over 1.5** · +198 (FanDuel)
+- **Knicks (NY):** Moneyline **NY win** · -242 (CBS)
+- **Raptors (TOR):** Moneyline **TOR win** · -173 (CBS)
+- **Alex Sarr (WAS):** Points **Over 9.5** · +133 (Kalshi, 43¢)
+- **J. Wells (MEM):** Points + Rebounds **Over 12.5** · -104 (CBS)
+
+Kalshi price converted to American odds, ignoring fees.
+
+### Evening analysis
+
+**Ticket #5**
+- **Wells PR o12.5:** CBS's model projects 17.3, nearly five above the line, in Miami at Memphis (226.5 to 230.5 total, near a pick'em). Memphis is missing Ty Jerome, Karim Lopez and Cameron Boozer, which should keep his minutes and shots high. Quinten Post is a game-time decision.
+- **Sarr o9.5 points:** Dimers lists the Wizards big man as value at 43¢. He is on the road at Boston, an 11.5-point favorite, so a garbage-time role could help his volume while a lopsided game could also cap his minutes.
+- **Harper o5.5 and Barrett o5.5 rebounds:** Both come from Dimers' value list for Spurs at Raptors (217.5 to 219.5 total, Toronto a 4.5-point home favorite). The two legs correlate positively because a game with many missed shots helps both, but a blowout cuts both.
+- **Risk & Correlation:** Three separate games, and the lines come from a thin data set. **Confidence 3/10.** I could not retrieve usage data, so these legs rest on model projections only.
+
+**Ticket #6**
+- **Hart steals o1.5 (+198):** Dimers' model backs him for 2+ steals at New Orleans. A steals prop is volatile but the plus price is acceptable for a long ticket.
+- **Knicks ML and Raptors ML:** Knicks are -6.5 at New Orleans. McBride is out, which thins the guard rotation slightly. Toronto is a 4.5-point home favorite over San Antonio, the less safe of the two.
+- **Sarr and Wells:** Same reasoning as Ticket #5, reused to keep the ticket tied to the stronger projections.
+- **Risk & Correlation:** Hart's steals correlate mildly with a Knicks win. Two chalk moneylines plus three props make a middling-risk five-leg. **Confidence 4/10.**
+
 Parlays are high-variance and nothing here is guaranteed.
 
 Sources:
@@ -77,3 +120,4 @@ Sources:
 - [CBS Sports NBA prop bets](https://www.cbssports.com/nba/picks/prop-bets)
 - [FanDuel Research: NBA props for Wednesday, Dec. 16](https://www.fanduel.com/research/nba-props-today-wednesday-dec-16) (via search summary; page not directly retrievable)
 - [Dimers: NBA player props for Dec. 16, 2026](https://www.dimers.com/nba/news/nba-player-props-12-16-2026-ac)
+- [CBS Sports NBA injuries](https://www.cbssports.com/nba/injuries/)
