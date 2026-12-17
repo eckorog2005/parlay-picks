@@ -73,6 +73,28 @@ Only two of the four legs are props. Prop odds are from a preview page's table a
 
 Parlays are high-variance and nothing here is guaranteed.
 
+## Evening Update (5:34 PM ET)
+
+Player-prop menus still could not be retrieved this evening. Searches returned only 2025 articles, and the sportsbook pages were blocked. I did not invent any prop lines, so this update has one new game-line ticket and no new prop tickets. The CBS odds page showed Thursday's three NBA games already marked "Final" before tip, so I treated its data cautiously. The lines below are the posted ranges across books. Re-check every price and injury status before betting.
+
+**Ticket #5 — Aggressive (4 legs, underdog lean plus the 49ers)** · est. **+1784**
+
+- **Hawks (ATL):** Moneyline **ATL win** · +150 (CBS consensus)
+- **Mavericks (DAL):** Spread **DAL +8.5** · -111 (CBS consensus)
+- **Pacers (IND):** Moneyline **IND win** · +112 (CBS consensus)
+- **49ers (SF):** Spread **SF -12.5** · -115 (DraftKings)
+
+Odds were multiplied from the listed prices. Books differ on these numbers, so the combined price is approximate.
+
+### Ticket #5 — Aggressive
+
+- **Matchup & usage context:** The three NBA legs back underdogs in tight-priced games. Atlanta is +150 at Denver, Dallas is +8.5 at Philadelphia, and Indiana is a +112 home dog against Portland. The 49ers leg is the one favorite, carried over from the morning slate.
+- **Defensive matchups:** I found no verified pace or defensive-rating data this evening. The case rests on the market spreads, not on matchup data.
+- **Game script correlation:** None between games. Dallas +8.5 and a Philadelphia win do not conflict, and Atlanta's moneyline is a harder bet than its +4.5 spread.
+- **Risk & correlation check:** Two moneyline underdogs must win outright, so this is a lottery ticket. **Confidence: 2/10.** Atlanta's injuries (Johnson, McCollum per the morning notes) were not re-verified.
+
+**Injury/status changes:** None could be confirmed this evening. The morning legs' injury notes above still stand and were not re-verified.
+
 Sources:
 - [CBS Sports NBA odds](https://www.cbssports.com/nba/odds/)
 - [CBS Sports NFL odds](https://www.cbssports.com/nfl/odds/)
