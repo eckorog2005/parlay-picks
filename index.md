@@ -30,10 +30,10 @@ Durant's price is Kalshi's 38¢ converted to American odds. Anunoby's book was n
 
 - **Noah Clowney (BKN):** Points **Over 9.5** · +163 (Kalshi)
 - **Dejounte Murray (PHX):** Points **Over 14.5** · +163 (Kalshi)
-- **John Collins (UTA):** Points **Over 14.5** · +163 (Kalshi)
+- **John Collins (team unconfirmed):** Points **Over 14.5** · +163 (Kalshi)
 - **Thunder (OKC):** Moneyline **OKC win** · -165 (BetMGM)
 
-Kalshi prices of 38¢ are converted to American odds. The source did not name Collins's team, so it is listed as I best read it from the game context; verify before betting.
+Kalshi prices of 38¢ are converted to American odds. The source placed Collins in the Pistons-Cavaliers game but did not name his team; verify his team and status before betting.
 
 ### Analysis
 
