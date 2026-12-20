@@ -79,8 +79,58 @@ Odds from different books, converted and multiplied by me. Lines move, so confir
 
 *Parlays are high-variance and nothing here is guaranteed.*
 
+## Evening Update (5:40 PM ET)
+
+Only Sunday Night Football (Lions at Vikings, 8:20 PM ET) is still ahead tonight, so the new tickets are built on that game. I could not find a verified NBA board, so no NBA legs. Prices below come from the SportsBettingDime prop page and Covers, and the sources did not name the books.
+
+**Injury/status changes**
+
+- I could not find any late-scratch news for the morning tickets, and I did not check results from the earlier games. Re-check inactives for any leg whose game has not started.
+- **Jahmyr Gibbs (DET):** Missed Week 14 with an ankle injury but carries no game designation and is expected to play. Tickets #5 and #6 depend on this, so confirm before kickoff.
+- Lions offensive line is thin (multiple starters out, possibly a third-string center), per Covers.
+
+**Ticket #5 — Aggressive (4 legs, Vikings win script)** · est. **+1100**
+
+- **Vikings (MIN):** Moneyline **MIN win** · -220
+- **Justin Jefferson (MIN):** Receiving Yards **Over 90.5** · -115
+- **Kirk Cousins (MIN):** Passing TDs **Over 1.5** · -167
+- **Jordan Mason (MIN):** Anytime TD **Yes** · +182
+
+Combined odds are the straight product of the leg prices. A sportsbook same-game parlay will likely price this shorter because the legs are correlated.
+
+**Ticket #6 — Aggressive (6 legs, Lions shootout props)** · est. **+3400**
+
+- **Jahmyr Gibbs (DET):** Rushing Yards **Over 88.5** · -115
+- **Jahmyr Gibbs (DET):** Receiving Yards **Over 25.5** · -115
+- **Jahmyr Gibbs (DET):** Anytime TD **Yes** · -187
+- **Amon-Ra St. Brown (DET):** Receiving Yards **Over 75.5** · -113
+- **Jared Goff (DET):** Passing Yards **Over 236.5** · -115
+- **Sam LaPorta (DET):** Receiving Yards **Over 36.5** · -115
+
+Combined odds are the straight product of the leg prices, so a same-game parlay will likely pay less.
+
+### Evening analysis
+
+**Ticket #5 — Vikings win script**
+
+- **Vikings ML:** Minnesota is a 4-point home favorite (opened -2.5, moved to -4.5, settled -4) at -220 on a 45 total. The Vikings rank at the top for pressures, sacks and pass rush win rate, against a Lions line missing starters.
+- **Jefferson over 90.5 yards and Cousins over 1.5 TD passes:** Detroit allows 264.2 passing yards per game, and one preview cites the second-most receiving yards allowed per game. Sources split on Jefferson's number (some lean under 88.5-89.5), so this is the least certain leg.
+- **Mason anytime TD:** Covers gives a model probability of up to 42%. Detroit's red-zone defense allows touchdowns on nearly 67% of trips. The +182 price is the best value on the ticket.
+- **Risk & Correlation:** The legs correlate positively (a Vikings win usually comes with Cousins touchdown passes), though Mason's rushing score competes with Cousins TD passes. Minnesota's strong pass rush also cuts against a high-volume passing game. **Confidence: 3/10.**
+
+**Ticket #6 — Lions shootout props**
+
+- **Gibbs rushing, receiving and anytime TD:** Eight of his 12 games went over 85.5 rushing yards this season (111.4 average), and several previews project him near 34-40 receiving yards against the 25.5 line. Minnesota is stout in the air but he can feast on checkdowns. Anytime TD at -187 is the shortest price in the ticket.
+- **St. Brown over 75.5, Goff over 236.5, LaPorta over 36.5:** FTN likes Goff over 234.5 yards. Minnesota allows the fourth-fewest air yards, so these three are the thin spots, and the thin Lions line is a real concern for Goff.
+- **Risk & Correlation:** Three Gibbs legs are the same player and positively correlated with each other. Goff over and Gibbs rushing over conflict in part, since a Lions run-heavy script means fewer pass attempts (one source likes Goff under 33.5 attempts). If Detroit trails, Gibbs rushing suffers. Also, any Gibbs setback sinks three legs at once. **Confidence: 1/10.** Lottery-style payout.
+
 Sources:
 - [CBS Sports Week 15 NFL odds](https://cbssports.com/betting/news/week-15-nfl-betting-odds-lines-spreads-totals)
 - [CBS Sports Sunday anytime TD picks](https://www.cbssports.com/betting/news/chase-brown-kyren-williams-among-best-anytime-touchdown-scorer-picks-for-nfl-week-15-sunday-schedule/)
 - [SI Cowboys vs. Rams prop bets](https://www.si.com/betting/cowboys-vs-rams-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-15-2026)
 - [Action Network Sunday anytime TD props](https://www.actionnetwork.com/nfl/nfl-anytime-touchdown-scorer-props-sunday-week-15-picks)
+- [SportsBettingDime Lions-Vikings SNF props](https://www.sportsbettingdime.com/news/nfl/lions-vikings-touchdown-picks-player-props-bet-snf-week-15/)
+- [Covers Lions vs. Vikings SNF picks](https://www.covers.com/nfl/lions-vs-vikings-prediction-picks-odds-best-bets-tonight-dec-20-2026)
+- [SI on Gibbs injury news](https://www.si.com/betting/jahmyr-gibbs-injury-news-doesn-t-change-lions-vs-vikings-odds-for-sunday-night-football-in-week-15-2026)
+- [FTN Fantasy SNF prop bets](https://ftnfantasy.com/nfl/best-nfl-week-15-player-prop-bets-lions-vs-vikings-snf-picks)
+- [Predictem NFC North props](https://www.predictem.com/nfl/lions-at-vikings-snf-4-nfc-north-prop-bets-for-dec-20/)
