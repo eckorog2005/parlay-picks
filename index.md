@@ -30,7 +30,57 @@ Combined odds are my own multiplication of the listed prices; books may price co
 
 Parlays are high-variance and nothing here is guaranteed.
 
+## Evening Update (5:34 PM ET)
+
+Props are now posted for Patriots at Chiefs (8:15 PM ET), and an NBA game is on tonight after all: Trail Blazers at Nets (7:30 PM ET). Only lines I could verify are used; many props had no price listed, so those were skipped.
+
+**Injury/status changes**
+
+- Patriots RB TreVeyon Henderson is reported out; Tommy DeVito's rib injury still clouds the Patriots offense.
+- Kelce anytime TD has moved from +230 to about +210 (DraftKings), so morning Ticket #2 pays slightly less.
+- Blazers: Damian Lillard, Shaedon Sharpe, Vit Krejci, John Tonje and Chris Youngblood are out; Jrue Holiday is questionable. Nets had no report filed yet.
+
+**Ticket #3 — Aggressive (4 legs, Chiefs run-heavy script)** · est. **+1635**
+
+- **Patrick Mahomes (KC):** Passing yards **Under 228.5** · -113 (DraftKings)
+- **Kenneth Walker III (KC):** Anytime TD **Yes** · -170 (consensus)
+- **Travis Kelce (KC):** Receiving yards **Over 42.5** · -115 (bet365)
+- **Travis Kelce (KC):** Anytime TD **Yes** · +210 (DraftKings)
+
+Prices come from different books and are multiplied by me; a single book may price this differently.
+
+**Ticket #4 — Aggressive (4 legs, Nets competitive slow game)** · est. **+1124**
+
+- **Trey Murphy III (BKN):** Threes made **Over 2.5** · -115 (book not named)
+- **Day'Ron Sharpe (BKN):** Points **Over 8.5** · -120 (Action Network)
+- **Nets (BKN):** Spread **+7.5** · -115 (DraftKings)
+- **Game Total (POR@BKN):** Total points **Under 220.5** · -110 (DraftKings)
+
+Prices come from different sources and are multiplied by me; props are not confirmed at one book.
+
+**Ticket #5 — Aggressive (6 legs, cross-game longshot)** · est. **+3487**
+
+- **Patrick Mahomes (KC):** Passing yards **Under 228.5** · -113 (DraftKings)
+- **Kenneth Walker III (KC):** Anytime TD **Yes** · -170 (consensus)
+- **Travis Kelce (KC):** Receiving yards **Over 42.5** · -115 (bet365)
+- **Trey Murphy III (BKN):** Threes made **Over 2.5** · -115 (book not named)
+- **Day'Ron Sharpe (BKN):** Points **Over 8.5** · -120 (Action Network)
+- **Nets (BKN):** Spread **+7.5** · -115 (DraftKings)
+
+Odds are my own multiplication across different books.
+
+### Evening analysis
+
+**Ticket #3.** Kansas City is a big favorite with Mahomes' yardage under 228.5 already hit four times this season, and the Patriots offense is thin (Henderson out, DeVito hurt, wind in the forecast). A Chiefs lead means rushing volume for Walker (TD price -170 across books) and short-area targets for Kelce. Risk: Mahomes under and Kelce over pull slightly against each other, and Mahomes' status should be confirmed. Confidence: 4/10.
+
+**Ticket #4.** Portland is without Lillard and Sharpe, which should slow the pace; Nets +7.5 and the under (95% of handle on it) point the same way. Murphy's threes and Sharpe's points are volume-based, and a close game keeps both on the floor. Risk: the under works against Murphy's threes, and the Nets injury report was not yet filed. Confidence: 3/10.
+
+**Ticket #5.** Stacks the cleanest legs from Tickets #3 and #4 across two games, so it is independent and pays long. Confidence: 2/10.
+
 Sources:
 - [Covers: Patriots vs Chiefs prediction, picks, odds (Dec 21, 2026)](https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026)
 - [Rotowire: Patriots at Chiefs game page](https://www.rotowire.com/betting/nfl/game.php?id=2978745)
 - [ESPN: Week 15 picks and predictions](https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026)
+- [SI: Trail Blazers vs Nets prediction, odds and props (Dec 21, 2026)](https://www.si.com/betting/trail-blazers-vs-nets-prediction-odds-and-best-nba-prop-bets-for-monday-dec-21-2026)
+- [Action Network: Trail Blazers vs Nets prediction (Dec 21)](https://www.actionnetwork.com/nba/portland-trail-blazers-vs-brooklyn-nets-prediction-pick-nba-odds-for-monday-december-21)
+- [VSiN, SportsGrid, FantasyLabs, DK Network, bet365 MNF prop previews (search summaries)](https://dknetwork.draftkings.com/2026/12/21/todays-most-bet-nfl-player-props-patriots-vs-chiefs/)
