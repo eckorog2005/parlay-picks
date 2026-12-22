@@ -51,8 +51,8 @@ Prop lines finally surfaced on the Covers props page (priced through Polymarket)
 - **Daniss Jenkins (DET):** Points **Over 14.5** · price not posted (Polymarket)
 - **Collin Murray-Boyles (TOR):** Assists **Over 2.5** · price not posted (Polymarket)
 - **AJ Dybantsa (WAS):** Points **Under 18.5** · price not posted (Polymarket)
-- **Santi Aldama (MEM):** Rebounds **Over 5.5 (6+ Yes)** · price not posted (Polymarket)
-- **Yaxel Lendeborg (GS):** Points **Under 19.5 (20+ No)** · price not posted (Polymarket)
+- **Santi Aldama (DAL/GS game):** Rebounds **Over 5.5 (6+ Yes)** · price not posted (Polymarket)
+- **Yaxel Lendeborg (DAL/GS game):** Points **Under 19.5 (20+ No)** · price not posted (Polymarket)
 
 Team abbreviations for Aldama and Lendeborg are not confirmed by the source; treat the player names as the identifiers.
 
@@ -61,7 +61,7 @@ Team abbreviations for Aldama and Lendeborg are not confirmed by the source; tre
 - **Shai Gilgeous-Alexander (OKC):** Points **Over 29.5** · price not posted (Polymarket)
 - **Collin Murray-Boyles (TOR):** Assists **Over 2.5** · price not posted (Polymarket)
 - **AJ Dybantsa (WAS):** Points **Under 18.5** · price not posted (Polymarket)
-- **Santi Aldama (MEM):** Rebounds **Over 5.5 (6+ Yes)** · price not posted (Polymarket)
+- **Santi Aldama (DAL/GS game):** Rebounds **Over 5.5 (6+ Yes)** · price not posted (Polymarket)
 
 ### Evening analysis
 
