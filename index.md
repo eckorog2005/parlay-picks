@@ -41,8 +41,41 @@ I could not retrieve injury reports, pace or defensive-rating data for these gam
 
 **Ticket #3 (Longshot).** Every underdog wins and totals land opposite to the lean in the Dallas game. The unders on the first two games are consistent with tight, low-possession finishes where the dogs can steal a win. It is a pure lottery ticket. Confidence: 1/10.
 
+## Evening Update (5:40 PM ET)
+
+Prop lines finally surfaced on the Covers props page (priced through Polymarket). That page shows lines and analyst "play to" probabilities but no prices, so I could not find American odds or combined payouts for these tickets. I did not invent any. Check your book's price before betting; each leg should only be played if the price is at or better than roughly even money for a ~55-65% shot.
+
+**Ticket #4 — Aggressive (6 legs, multi-game player props)** · est. **odds not posted**
+
+- **Shai Gilgeous-Alexander (OKC):** Points **Over 29.5** · price not posted (Polymarket)
+- **Daniss Jenkins (DET):** Points **Over 14.5** · price not posted (Polymarket)
+- **Collin Murray-Boyles (TOR):** Assists **Over 2.5** · price not posted (Polymarket)
+- **AJ Dybantsa (WAS):** Points **Under 18.5** · price not posted (Polymarket)
+- **Santi Aldama (MEM):** Rebounds **Over 5.5 (6+ Yes)** · price not posted (Polymarket)
+- **Yaxel Lendeborg (GS):** Points **Under 19.5 (20+ No)** · price not posted (Polymarket)
+
+Team abbreviations for Aldama and Lendeborg are not confirmed by the source; treat the player names as the identifiers.
+
+**Ticket #5 — Aggressive (4 legs, multi-game player props)** · est. **odds not posted**
+
+- **Shai Gilgeous-Alexander (OKC):** Points **Over 29.5** · price not posted (Polymarket)
+- **Collin Murray-Boyles (TOR):** Assists **Over 2.5** · price not posted (Polymarket)
+- **AJ Dybantsa (WAS):** Points **Under 18.5** · price not posted (Polymarket)
+- **Santi Aldama (MEM):** Rebounds **Over 5.5 (6+ Yes)** · price not posted (Polymarket)
+
+### Evening analysis
+
+These come from one analyst page; I could not independently verify usage, minutes or defensive rankings, and no injury report for tonight was retrievable. The page describes the Raptors, Pistons, Thunder and Mavericks as shorthanded without naming players, which is the stated reason for Jenkins' bigger scoring role, Murray-Boyles' playmaking and Aldama's minutes. Steph Curry's status is unclear; Lendeborg has hit 20 points in only 5 of 12 games Curry missed, which supports the No.
+
+**Ticket #4.** Legs span three games, so they are mostly independent. Risk: six legs on thin information and unknown prices; Jenkins and Dybantsa depend on who is actually out. Confidence: 2/10.
+
+**Ticket #5.** Trimmed version with the highest analyst probabilities (SGA 64%, Dybantsa under 64%). Risk: SGA's 29.5 is a high bar if the game is a blowout. Confidence: 3/10.
+
+**Injury/status changes:** none found. No morning leg could be confirmed affected, but no official injury report was retrievable. Odds page (5:35 PM ET) shows spreads near WAS/TOR ±1.5, DET/OKC ±1.5 and DAL/GS ±2.5 at book rows, slightly different from this morning's numbers, so re-check Ticket #1's DAL +3.5.
+
 Sources:
 - [Covers: NBA matchups, Dec 22, 2026](https://www.covers.com/sports/nba/matchups)
 - [Covers: NBA odds, Dec 22, 2026](https://www.covers.com/sports/nba/odds)
+- [Covers: NBA player props, Dec 22, 2026](https://www.covers.com/nba/player-props-dec-22-2026)
 
 Parlays are high-variance and nothing here is guaranteed.
