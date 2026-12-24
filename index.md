@@ -2,71 +2,41 @@
 title: Parlay Picks
 ---
 
-# Today's Parlay Picks — 2026-12-23
+# Today's Parlay Picks — 2026-12-24
 
 > ⚠️ **Just for fun.** AI-generated picks, not betting advice, no guarantees. Gamble responsibly — 1-800-GAMBLER.
 
-Wednesday slate: no NFL games today. NBA has 15 games (last full night before Christmas). This morning I could only find game lines (spreads and moneylines, from a CBS Sports odds listing that may mix books and may be stale). Player prop lines and injury reports were not findable yet, so there are no player-prop tickets in this morning card and I did not guess any lines. The evening run will add prop tickets and re-check injuries and late scratches. Odds below are listed-consensus prices; spread legs are assumed at -110.
+Christmas Eve slate: no NBA games today (the NBA's five-game Christmas card is tomorrow). The only game is NFL Week 16: **Texans at Eagles, 8:15 PM ET (Prime Video)**. I could not find any player prop lines for this game, so there are no player-prop tickets this morning and I did not guess any lines. A single game also limits legs to spread, moneyline and total, so the 4+ leg and 6+ leg tickets are not possible from the lines I could verify. The evening run will re-check for props and injury news. Lines are DraftKings as of a preview article and may have moved.
 
-**Ticket #1 — Conservative (2 legs, two home/road favorites on the spread)** · est. **+264**
+**Ticket #1 — Conservative (2 legs, Houston to win and a low-scoring game)** · est. **+143**
 
-- **Cavaliers (CLE):** Spread **CLE -7.5** · -110 (consensus)
-- **Knicks (NY):** Spread **NY -6.5** · -110 (consensus)
+- **Texans (HOU):** Moneyline **HOU win** · -365 (DraftKings)
+- **Texans-Eagles (HOU/PHI):** Game Total **Under 37.5** · -110 (DraftKings)
 
-**Ticket #2 — Aggressive (4 legs, favorites plus two small underdogs on the moneyline)** · est. **+1087**
+**Ticket #2 — Aggressive (2 legs, Eagles upset in a grinder)** · est. **+648**
 
-- **Magic (ORL):** Moneyline **ORL win** · -161 (consensus)
-- **Pistons (DET):** Moneyline **DET win** · +110 (consensus)
-- **Pacers (IND):** Moneyline **IND win** · +124 (consensus)
-- **Warriors (GS):** Moneyline **GS win** · -180 (consensus)
+- **Eagles (PHI):** Moneyline **PHI win** · +292 (DraftKings)
+- **Texans-Eagles (HOU/PHI):** Game Total **Under 37.5** · -110 (DraftKings)
 
-**Ticket #3 — Aggressive longshot (6 legs, dog-heavy mix)** · est. **+5180**
+Odds for both tickets are the listed prices multiplied together and rounded; actual same-game parlay pricing at a sportsbook will differ.
 
-- **Pistons (DET):** Moneyline **DET win** · +110 (consensus)
-- **Pacers (IND):** Moneyline **IND win** · +124 (consensus)
-- **Lakers (LAL):** Moneyline **LAL win** · -185 (consensus)
-- **Thunder (OKC):** Moneyline **OKC win** · +100 (consensus)
-- **Raptors (TOR):** Spread **TOR +6.5** · -110 (consensus)
-- **Rockets (HOU):** Spread **HOU -5.5** · -110 (consensus)
+## Explanations & Analysis
 
-Odds are estimated by multiplying listed consensus prices; real prices vary by book. The two-prop-ticket requirement is not met this morning because no prop lines were available.
+**Ticket #1 — Conservative**
 
-## Analysis
+- **Texans ML:** Houston has C.J. Stroud (3,500+ yards, 27 TD, 8 INT) against an Eagles team on its third-string-type QB situation: Jalen Hurts is on IR, Joe Milton is doubtful, so Tanner McKee is expected to start, and the Eagles are 0-3 when he starts. Philadelphia also lists Saquon Barkley, Dallas Goedert and CB Riq Woolen as questionable, and has lost Zack Baun, Jalyx Hunt and Jonathan Greenard to IR. The Texans are only 3-9 ATS as favorites and rank 30th in rushing EPA, so I take the moneyline rather than laying 8.5.
+- **Under 37.5:** Houston has scored 19 or fewer in three straight games, its offense is weak on the ground, and the Eagles' offense is hobbled at QB. Covers' early lean was also the under, with weather and injuries able to push the total lower.
+- **Correlation and risk:** Mildly positive. A Houston win by a field goal or a touchdown fits an under. The risk is a Houston blowout or defensive touchdowns pushing the score past 38. Watch Barkley and Goedert status, since either being out lowers the total further. Confidence: 6/10.
 
-**Ticket #1 (Conservative).** Cleveland is a 7.5-point road favorite at Washington (WAS +250 ML, total ~227), a mismatch on talent and depth. New York is a ~6.5-point home favorite over Utah. Both are favorites in different games, so there is no negative correlation. Confidence 5/10. Risk: Cavs may rest starters if the game gets out of hand early, and a road favorite laying 7.5 needs a real margin.
+**Ticket #2 — Aggressive**
 
-**Ticket #2 (Aggressive).** Orlando is a home favorite against a Charlotte team on the road (total only ~205, a slow, defensive game). Detroit +110 at Atlanta and Indiana +124 at Phoenix are near pick'em games where the underdog price is a fair-to-slightly-generous number. Golden State is a -4.5 road favorite at the Clippers. These are independent games, so correlation is neutral. Confidence 3/10. Risk: three of four legs are close to coin flips and one late star scratch changes the numbers.
-
-**Ticket #3 (Longshot).** Mixes the same two dogs with the Lakers at home against Denver (-4.5), OKC +100 at New Orleans (the line is a pick'em), Toronto +6.5 at Memphis, and Houston -5.5 at Philadelphia. Everything depends on the stars playing, and I could not verify injuries this morning. Confidence 1/10. Risk: six legs, each near a coin flip, so this is a pure lottery ticket.
-
-## Evening Update (5:35 PM ET)
-
-Prop lines and injury reports were still not findable this evening (searches returned only prior-year articles), so I did not guess any player-prop lines; the two-prop-ticket requirement is not met today. Fresh tickets below use the latest game lines from CBS Sports (first-listed book; the page labeled games "Final," so treat its numbers as possibly stale). Several lines moved since morning (CLE now -8.5, NY now -8.5, HOU -5.5). Injury/status changes for the morning tickets could not be verified; check starters before tip-off.
-
-**Ticket #4 — Aggressive (4 legs, big favorites on the spread)** · est. **+1226**
-
-- **Spurs (SA):** Spread **SA -11.5** · -105 (CBS consensus)
-- **Timberwolves (MIN):** Spread **MIN -11.5** · -106 (CBS consensus)
-- **Mavericks (DAL):** Spread **DAL -6.5** · -118 (CBS consensus)
-- **Heat (MIA):** Spread **MIA -8.5** · -112 (CBS consensus)
-
-**Ticket #5 — Aggressive longshot (6 legs, underdogs plus the points)** · est. **+5150**
-
-- **Hornets (CHA):** Spread **CHA +3.5** · -104 (CBS consensus)
-- **Jazz (UTA):** Spread **UTA +6.5** · -112 (CBS consensus)
-- **Raptors (TOR):** Spread **TOR +6.5** · -105 (CBS consensus)
-- **76ers (PHI):** Spread **PHI +3.5** · -102 (CBS consensus)
-- **Pelicans (NO):** Spread **NO +2.5** · -111 (CBS consensus)
-- **Nuggets (DEN):** Spread **DEN +3.5** · -108 (CBS consensus)
-
-Odds are estimated by multiplying listed prices; real prices vary by book.
-
-**Ticket #4.** Double-digit favorites (San Antonio at Brooklyn, Minnesota at Milwaukee) carry blowout and garbage-time risk, so the two big spreads are the weakest legs; Dallas at Sacramento and Miami vs. Chicago (total 236.5) are more moderate. Games are independent. Confidence 3/10. Risk: starters sitting late in blowouts can erase covers, and no injury check was possible.
-
-**Ticket #5.** A "get the points" ladder: every leg stays alive in a loss of a few points, and most spreads sit under one possession. Games are independent, and the legs are all near coin flips on the number. Confidence 1/10. Risk: six legs at roughly 50% each is a lottery ticket.
+- **Eagles ML (+292):** The market implies about a 25% Philadelphia win chance. Philadelphia is 4-5 ATS as an underdog, and Houston is 3-9 ATS as a favorite with a poor run game, so a close, low-scoring game gives the home dog a real path.
+- **Under 37.5:** The same game script that lets Philadelphia win is a slow, field-position game, so the legs correlate positively.
+- **Risk:** It needs a McKee-led offense to outscore Houston. Eagles are 0-3 with him starting. This is a lottery-style ticket. Confidence: 3/10.
 
 Sources:
-- [CBS Sports NBA schedule, 12/23/2026](https://www.cbssports.com/nba/schedule/20261223/)
-- [CBS Sports NBA odds](https://www.cbssports.com/nba/odds/) (re-checked 5:35 PM ET)
+- [SI: Texans vs Eagles prediction, odds, spread, injuries](https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026)
+- [Covers: Texans vs Eagles prediction and early odds](https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-early-leans-week-16-2026)
+- [BetMGM: NBA Christmas Day schedule and odds](https://sports.betmgm.com/en/blog/nba/nba-christmas-day-schedule-betting-odds-2026-bm23/)
 
 Parlays are high-variance and nothing here is guaranteed.
