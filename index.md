@@ -34,9 +34,19 @@ Odds for both tickets are the listed prices multiplied together and rounded; act
 - **Under 37.5:** The same game script that lets Philadelphia win is a slow, field-position game, so the legs correlate positively.
 - **Risk:** It needs a McKee-led offense to outscore Houston. Eagles are 0-3 with him starting. This is a lottery-style ticket. Confidence: 3/10.
 
+## Evening Update (5:40 PM ET)
+
+I re-checked for player prop lines for tonight's Texans-Eagles game and still could not find any posted lines (no McKee, Collins, Barkley or other prop numbers in the sources I can reach), so there are no player-prop tickets and I did not guess any. A single game also cannot support the 4+ leg tickets from verified lines, so I am not adding new tickets rather than repeating the morning ones.
+
+Injury/status changes:
+
+- No new status changes found since the morning. Per the latest reports, Barkley is still questionable, Hurts is on IR, Milton is doubtful, and Tanner McKee is expected to start. Check the final inactives before kickoff.
+- Lines have drifted by book: BetMGM shows Texans -6.5 with the under at 37, Circa shows Texans -7 and a total of 36.5. The morning Under 37.5 legs are still priced at DraftKings, but a lower total elsewhere means slightly less value on them.
+
 Sources:
 - [SI: Texans vs Eagles prediction, odds, spread, injuries](https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026)
 - [Covers: Texans vs Eagles prediction and early odds](https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-early-leans-week-16-2026)
+- [PhillyVoice: Eagles-Texans Week 16 odds preview](https://www.phillyvoice.com/eagles-texans-week-16-odds-moneylines-preview-tanner-mckee-cj-stroud-christmas-eve-nfl/)
 - [BetMGM: NBA Christmas Day schedule and odds](https://sports.betmgm.com/en/blog/nba/nba-christmas-day-schedule-betting-odds-2026-bm23/)
 
 Parlays are high-variance and nothing here is guaranteed.
