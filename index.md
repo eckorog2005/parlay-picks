@@ -2,51 +2,72 @@
 title: Parlay Picks
 ---
 
-# Today's Parlay Picks — 2026-12-24
+# Today's Parlay Picks — 2026-12-25
 
 > ⚠️ **Just for fun.** AI-generated picks, not betting advice, no guarantees. Gamble responsibly — 1-800-GAMBLER.
 
-Christmas Eve slate: no NBA games today (the NBA's five-game Christmas card is tomorrow). The only game is NFL Week 16: **Texans at Eagles, 8:15 PM ET (Prime Video)**. I could not find any player prop lines for this game, so there are no player-prop tickets this morning and I did not guess any lines. A single game also limits legs to spread, moneyline and total, so the 4+ leg and 6+ leg tickets are not possible from the lines I could verify. The evening run will re-check for props and injury news. Lines are DraftKings as of a preview article and may have moved.
+Christmas Day slate (morning run): three NFL games on Netflix/FOX — Packers at Bears (1:00 PM ET), Bills at Broncos (4:30 PM ET), Rams at Seahawks (8:15 PM ET). The NBA's five-game Christmas card is also on, but I could only find preseason (August) lines and no player props for it, so I did not build NBA tickets and did not guess any lines. The evening run will re-check. Lines are mostly DraftKings from Dec 24 articles and may have moved; books are mixed within tickets, so shop each leg.
 
-**Ticket #1 — Conservative (2 legs, Houston to win and a low-scoring game)** · est. **+143**
+**Ticket #1 — Conservative (2 legs, Bills win + Seahawks offense)** · est. **+163**
 
-- **Texans (HOU):** Moneyline **HOU win** · -365 (DraftKings)
-- **Texans-Eagles (HOU/PHI):** Game Total **Under 37.5** · -110 (DraftKings)
+- **Bills (BUF):** Moneyline **BUF win** · -180 (DraftKings)
+- **Seahawks (SEA):** Team Total **Over 20.5 points** · -145 (DraftKings)
 
-**Ticket #2 — Aggressive (2 legs, Eagles upset in a grinder)** · est. **+648**
+**Ticket #2 — Aggressive (4 legs, Packers-Bears shootout plus Bills receivers)** · est. **+1105**
 
-- **Eagles (PHI):** Moneyline **PHI win** · +292 (DraftKings)
-- **Texans-Eagles (HOU/PHI):** Game Total **Under 37.5** · -110 (DraftKings)
+- **Jordan Love (GB):** Passing Yards **Over 267.5** · -115 (Hard Rock)
+- **Jordan Love (GB):** Passing TDs **Over 1.5** · -124 (DraftKings)
+- **Colston Loveland (CHI):** Receiving Yards **Over 29.5** · -111 (DraftKings)
+- **Jaylen Waddle + Khalil Shakir (BUF):** Combined Receiving Yards **Over 97.5** · -114 (DraftKings)
 
-Odds for both tickets are the listed prices multiplied together and rounded; actual same-game parlay pricing at a sportsbook will differ.
+Odds are my own calculation from the listed leg prices; actual parlay payout may differ.
+
+**Ticket #3 — Aggressive (5 legs, anytime TD scorers)** · est. **+1739**
+
+- **James Cook (BUF):** Anytime TD **Yes** · -165 (DraftKings)
+- **Josh Allen (BUF):** Anytime TD **Yes** · -145 (FanDuel)
+- **Josh Jacobs (GB):** Anytime TD **Yes** · -145 (DraftKings)
+- **Jaxon Smith-Njigba (SEA):** Anytime TD **Yes** · -110 (DraftKings)
+- **Blake Corum (LAR):** Anytime TD **Yes** · +110 (DraftKings)
+
+**Ticket #4 — Aggressive (6 legs, props longshot)** · est. **+6040**
+
+- **Jordan Love (GB):** Passing Yards **Over 267.5** · -115 (Hard Rock)
+- **Colston Loveland (CHI):** Receiving Yards **Over 29.5** · -111 (DraftKings)
+- **RJ Harvey (DEN):** Receiving Yards **Over 32.5** · -113 (DraftKings)
+- **Jaylen Waddle + Khalil Shakir (BUF):** Combined Receiving Yards **Over 97.5** · -114 (DraftKings)
+- **Matthew Stafford (LAR):** Rushing Yards **Over 0.5** · +117 (DraftKings)
+- **Christian Watson (GB):** Anytime TD **Yes** · +125 (DraftKings)
 
 ## Explanations & Analysis
 
-**Ticket #1 — Conservative**
+### Ticket #1 — Conservative
+- **Bills ML (-180):** Bills are 3-point road favorites in a 52.5 total, the best offense on the board against a Broncos defense missing LB Alex Singleton. Game script: Buffalo leading keeps Cook and Allen on the field.
+- **Seahawks Team Total Over 20.5 (-145):** Seattle is a 3.5-point home favorite in a ~40 total (implied ~22). Davante Adams is out for the Rams, which lowers LA's pace of scoring but not Seattle's; Charbonnet's concussion shifts work to others (Mixon may debut).
+- **Risk:** Independent games, so no correlation issues. Main risk: a Buffalo upset or a Seattle slog. Confidence **6/10**.
 
-- **Texans ML:** Houston has C.J. Stroud (3,500+ yards, 27 TD, 8 INT) against an Eagles team on its third-string-type QB situation: Jalen Hurts is on IR, Joe Milton is doubtful, so Tanner McKee is expected to start, and the Eagles are 0-3 when he starts. Philadelphia also lists Saquon Barkley, Dallas Goedert and CB Riq Woolen as questionable, and has lost Zack Baun, Jalyx Hunt and Jonathan Greenard to IR. The Texans are only 3-9 ATS as favorites and rank 30th in rushing EPA, so I take the moneyline rather than laying 8.5.
-- **Under 37.5:** Houston has scored 19 or fewer in three straight games, its offense is weak on the ground, and the Eagles' offense is hobbled at QB. Covers' early lean was also the under, with weather and injuries able to push the total lower.
-- **Correlation and risk:** Mildly positive. A Houston win by a field goal or a touchdown fits an under. The risk is a Houston blowout or defensive touchdowns pushing the score past 38. Watch Barkley and Goedert status, since either being out lowers the total further. Confidence: 6/10.
+### Ticket #2 — Aggressive
+- **Love yards and 2+ TDs:** Packers-Bears total is 48.5 with Chicago -3.5, which implies a trailing, pass-heavy Green Bay script. Love's Over 1.5 TD price (-124) is the sharper-than-expected leg because the Bears secondary is reportedly thin (specific names unconfirmed).
+- **Loveland Over 29.5:** Returns from a knee sprain as a full practice participant after three missed games; a low bar if usage is normal. Positive correlation with a Chicago-leading shootout.
+- **Waddle + Shakir Over 97.5:** Combo prop in the 52.5-total game; passing volume is likely if Denver keeps pace.
+- **Risk:** Love yards and TDs are strongly correlated with each other (good), but Loveland's snap count is a load-management risk. Confidence **4/10**.
 
-**Ticket #2 — Aggressive**
+### Ticket #3 — Aggressive (ATD)
+- **Cook, Allen:** Bills' high-total game gives them the highest TD equity on the slate; both are heavy-juice. Allen's rushing TD role is stable.
+- **Jacobs:** Goal-line back in a game Chicago is favored in; lead script is mildly negative but the 48.5 total supports scoring.
+- **Smith-Njigba:** Target hub in an offense that has lost Charbonnet; priced near even.
+- **Corum:** Plus money with Rams depth hit; volume depends on game flow.
+- **Risk:** Five legs with real TD variance; Bills legs positively correlate. Confidence **3/10**.
 
-- **Eagles ML (+292):** The market implies about a 25% Philadelphia win chance. Philadelphia is 4-5 ATS as an underdog, and Houston is 3-9 ATS as a favorite with a poor run game, so a close, low-scoring game gives the home dog a real path.
-- **Under 37.5:** The same game script that lets Philadelphia win is a slow, field-position game, so the legs correlate positively.
-- **Risk:** It needs a McKee-led offense to outscore Houston. Eagles are 0-3 with him starting. This is a lottery-style ticket. Confidence: 3/10.
+### Ticket #4 — Aggressive longshot
+- Mixes the best volume props across the Packers-Bears and Bills-Broncos games. **Harvey Over 32.5 receiving** benefits from a trailing Denver; **Stafford Over 0.5 rushing yards** is a near-coin-flip at plus money (any scramble or kneel-down counts only if net positive; kneel-downs can hurt). **Watson ATD (+125)** is a Packers receiver with a high TD rate.
+- **Risk:** Shares legs with Ticket #2; Harvey (trailing script) is negatively correlated with a comfortable Bills win in Ticket #1. Confidence **2/10**.
 
-## Evening Update (5:40 PM ET)
-
-I re-checked for player prop lines for tonight's Texans-Eagles game and still could not find any posted lines (no McKee, Collins, Barkley or other prop numbers in the sources I can reach), so there are no player-prop tickets and I did not guess any. A single game also cannot support the 4+ leg tickets from verified lines, so I am not adding new tickets rather than repeating the morning ones.
-
-Injury/status changes:
-
-- No new status changes found since the morning. Per the latest reports, Barkley is still questionable, Hurts is on IR, Milton is doubtful, and Tanner McKee is expected to start. Check the final inactives before kickoff.
-- Lines have drifted by book: BetMGM shows Texans -6.5 with the under at 37, Circa shows Texans -7 and a total of 36.5. The morning Under 37.5 legs are still priced at DraftKings, but a lower total elsewhere means slightly less value on them.
+*Parlays are high-variance and nothing here is guaranteed.*
 
 Sources:
-- [SI: Texans vs Eagles prediction, odds, spread, injuries](https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026)
-- [Covers: Texans vs Eagles prediction and early odds](https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-early-leans-week-16-2026)
-- [PhillyVoice: Eagles-Texans Week 16 odds preview](https://www.phillyvoice.com/eagles-texans-week-16-odds-moneylines-preview-tanner-mckee-cj-stroud-christmas-eve-nfl/)
-- [BetMGM: NBA Christmas Day schedule and odds](https://sports.betmgm.com/en/blog/nba/nba-christmas-day-schedule-betting-odds-2026-bm23/)
-
-Parlays are high-variance and nothing here is guaranteed.
+- [CBS Sports — NFL Christmas betting guide](https://www.cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers/)
+- [FOX Sports — 2026 NFL Christmas odds](https://www.foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games)
+- [RotoBaller — NFL Christmas Day player props](https://www.rotoballer.com/nfl-betting-picks-player-props-for-christmas-day/2028315)
+- [Action Network — Christmas anytime TD props](https://www.actionnetwork.com/nfl/nfl-anytime-touchdown-scorer-player-props-friday-christmas-week-16-picks)
+- [The Lines — Christmas anytime TD props](https://www.thelines.com/nfl/player-props/anytime-touchdown-scorer-today-12-25-x-mas-td-punch-ins/)
