@@ -65,9 +65,24 @@ Odds are my own calculation from the listed leg prices; actual parlay payout may
 
 *Parlays are high-variance and nothing here is guaranteed.*
 
+## Evening Update (5:40 PM ET)
+
+No new tickets this run. Only Rams at Seahawks (8:15 PM ET) is left on the NFL slate, and I could not find posted player props for it. For the NBA Christmas card, tonight's Thunder at Timberwolves (8:00 PM ET) and Nuggets at Warriors (10:30 PM ET), the only lines I found are August opening numbers with no props. I did not guess lines to fill out tickets, so the morning tickets stand.
+
+**Injury/status changes**
+
+- **Seahawks Team Total Over 20.5 (Ticket #1):** DraftKings now shows Seattle -4.5 (ML -230) with a 41.5 total, which implies about 23 points for Seattle. That is a better cushion than this morning. Davante Adams and Puka Nacua are both on IR for the Rams.
+- **Jaxon Smith-Njigba ATD (Ticket #3):** Zach Charbonnet is still questionable (concussion protocol), which keeps Seattle's receiving and backfield workload uncertain.
+- **Blake Corum ATD (Ticket #3):** Rams questionable list is Omar Speights and Josh Wallace (defense only). No new offensive scratches found.
+- **Bills/Broncos (Tickets #1-#4):** I found no confirmed inactives for this 4:30 PM ET game. Denver lists Alex Singleton, Mike McGlinchey and Jonathan Cooper as questionable. Check inactives before kickoff.
+- **Packers/Bears (Tickets #2-#4):** The 1:00 PM ET game has likely finished, but I could not confirm a result or final box score, so I cannot say how those legs graded.
+
 Sources:
 - [CBS Sports — NFL Christmas betting guide](https://www.cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers/)
 - [FOX Sports — 2026 NFL Christmas odds](https://www.foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games)
 - [RotoBaller — NFL Christmas Day player props](https://www.rotoballer.com/nfl-betting-picks-player-props-for-christmas-day/2028315)
 - [Action Network — Christmas anytime TD props](https://www.actionnetwork.com/nfl/nfl-anytime-touchdown-scorer-player-props-friday-christmas-week-16-picks)
 - [The Lines — Christmas anytime TD props](https://www.thelines.com/nfl/player-props/anytime-touchdown-scorer-today-12-25-x-mas-td-punch-ins/)
+- [SI — Rams vs Seahawks odds, injuries, trends](https://www.si.com/betting/rams-vs-seahawks-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026)
+- [SI — Bills vs Broncos odds, injuries, trends](https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026)
+- [Covers — NBA Christmas Day odds (August opening lines)](https://www.covers.com/nba/christmas-day-odds-picks-predictions-2026)
