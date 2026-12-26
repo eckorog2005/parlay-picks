@@ -2,87 +2,66 @@
 title: Parlay Picks
 ---
 
-# Today's Parlay Picks — 2026-12-25
+# Today's Parlay Picks — 2026-12-26
 
 > ⚠️ **Just for fun.** AI-generated picks, not betting advice, no guarantees. Gamble responsibly — 1-800-GAMBLER.
 
-Christmas Day slate (morning run): three NFL games on Netflix/FOX — Packers at Bears (1:00 PM ET), Bills at Broncos (4:30 PM ET), Rams at Seahawks (8:15 PM ET). The NBA's five-game Christmas card is also on, but I could only find preseason (August) lines and no player props for it, so I did not build NBA tickets and did not guess any lines. The evening run will re-check. Lines are mostly DraftKings from Dec 24 articles and may have moved; books are mixed within tickets, so shop each leg.
+Saturday slate (morning run): two NFL Week 16 games — Bengals at Colts and Commanders at Vikings (8:00 PM ET). I could not find any NBA slate or current NBA prop lines for today, so no NBA tickets were built and no lines were guessed. Full prop boards were only available for Bengals-Colts (DraftKings, via ESPN); Commanders-Vikings props were not posted in anything I could retrieve, so that game is used for game lines only. Lines may have moved, so shop each leg. The evening run will re-check.
 
-**Ticket #1 — Conservative (2 legs, Bills win + Seahawks offense)** · est. **+163**
+**Ticket #1 — Conservative (3 legs, two favorites plus Chase TD)** · est. **+133**
 
-- **Bills (BUF):** Moneyline **BUF win** · -180 (DraftKings)
-- **Seahawks (SEA):** Team Total **Over 20.5 points** · -145 (DraftKings)
+- **Bengals (CIN):** Moneyline **CIN win** · -451 (DraftKings)
+- **Vikings (MIN):** Moneyline **MIN win** · -325 (sportsbook not specified)
+- **Ja'Marr Chase (CIN):** Anytime TD **Yes** · -220 (DraftKings)
 
-**Ticket #2 — Aggressive (4 legs, Packers-Bears shootout plus Bills receivers)** · est. **+1105**
+Odds are the straight product of the three prices; Chase's TD is positively correlated with a Bengals win, so books may price it slightly lower.
 
-- **Jordan Love (GB):** Passing Yards **Over 267.5** · -115 (Hard Rock)
-- **Jordan Love (GB):** Passing TDs **Over 1.5** · -124 (DraftKings)
-- **Colston Loveland (CHI):** Receiving Yards **Over 29.5** · -111 (DraftKings)
-- **Jaylen Waddle + Khalil Shakir (BUF):** Combined Receiving Yards **Over 97.5** · -114 (DraftKings)
+**Ticket #2 — Aggressive (4 legs, Bengals-Colts shootout props)** · est. **+1000**
 
-Odds are my own calculation from the listed leg prices; actual parlay payout may differ.
+- **Joe Burrow (CIN):** Passing Yards **Over 298.5** · -112 (DraftKings)
+- **Ja'Marr Chase (CIN):** Receiving Yards **Over 96.5** · -111 (DraftKings)
+- **Jonathan Taylor (IND):** Rushing Yards **Over 57.5** · -113 (DraftKings)
+- **Tyler Warren (IND):** Receiving Yards **Over 43.5** · -110 (DraftKings)
 
-**Ticket #3 — Aggressive (5 legs, anytime TD scorers)** · est. **+1739**
+Straight product is about +1195; I shaded it down because same-game parlays are usually priced lower for correlation.
 
-- **James Cook (BUF):** Anytime TD **Yes** · -165 (DraftKings)
-- **Josh Allen (BUF):** Anytime TD **Yes** · -145 (FanDuel)
-- **Josh Jacobs (GB):** Anytime TD **Yes** · -145 (DraftKings)
-- **Jaxon Smith-Njigba (SEA):** Anytime TD **Yes** · -110 (DraftKings)
-- **Blake Corum (LAR):** Anytime TD **Yes** · +110 (DraftKings)
+**Ticket #3 — Aggressive longshot (6 legs, Bengals-Colts full-game props)** · est. **+2500**
 
-**Ticket #4 — Aggressive (6 legs, props longshot)** · est. **+6040**
+- **Joe Burrow (CIN):** Passing Yards **Over 298.5** · -112 (DraftKings)
+- **Ja'Marr Chase (CIN):** Receiving Yards **Over 96.5** · -111 (DraftKings)
+- **Tee Higgins (CIN):** Receiving Yards **Over 76.5** · -111 (DraftKings)
+- **Jonathan Taylor (IND):** Rushing Yards **Over 57.5** · -113 (DraftKings)
+- **Tyler Warren (IND):** Receiving Yards **Over 43.5** · -110 (DraftKings)
+- **Anthony Richardson Sr. (IND):** Rushing Yards **Over 49.5** · -112 (DraftKings)
 
-- **Jordan Love (GB):** Passing Yards **Over 267.5** · -115 (Hard Rock)
-- **Colston Loveland (CHI):** Receiving Yards **Over 29.5** · -111 (DraftKings)
-- **RJ Harvey (DEN):** Receiving Yards **Over 32.5** · -113 (DraftKings)
-- **Jaylen Waddle + Khalil Shakir (BUF):** Combined Receiving Yards **Over 97.5** · -114 (DraftKings)
-- **Matthew Stafford (LAR):** Rushing Yards **Over 0.5** · +117 (DraftKings)
-- **Christian Watson (GB):** Anytime TD **Yes** · +125 (DraftKings)
+Straight product is about +4500; the estimate is shaded down for correlation and sportsbook SGP pricing, so treat it as rough.
+
+**Ticket #4 — Aggressive (4 legs, anytime TD props)** · est. **+880**
+
+- **Tee Higgins (CIN):** Anytime TD **Yes** · -130 (DraftKings)
+- **Jonathan Taylor (IND):** Anytime TD **Yes** · -155 (DraftKings)
+- **Justin Jefferson (MIN):** Anytime TD **Yes** · -130 (FanDuel)
+- **Ja'Marr Chase (CIN):** Receiving Yards **Over 96.5** · -111 (DraftKings)
+
+Jefferson's price comes from a separate source and a different book than the rest, so confirm it before betting.
 
 ## Explanations & Analysis
 
-### Ticket #1 — Conservative
-- **Bills ML (-180):** Bills are 3-point road favorites in a 52.5 total, the best offense on the board against a Broncos defense missing LB Alex Singleton. Game script: Buffalo leading keeps Cook and Allen on the field.
-- **Seahawks Team Total Over 20.5 (-145):** Seattle is a 3.5-point home favorite in a ~40 total (implied ~22). Davante Adams is out for the Rams, which lowers LA's pace of scoring but not Seattle's; Charbonnet's concussion shifts work to others (Mixon may debut).
-- **Risk:** Independent games, so no correlation issues. Main risk: a Buffalo upset or a Seattle slog. Confidence **6/10**.
+**Ticket #1 — Conservative.** Bengals are -9.5 (opened -7.5) with a 53.5 total, and ESPN's FPI gives them a 67.5% win chance. The Colts have lost Grover Stewart and CJ Allen to IR. Minnesota has the league's lowest points allowed (16.3 per game), the second-best pass defense (170 yards per game) and a top-five defensive EPA. Washington has the league's worst sack rate on defense and several WRs on IR (McLaurin, Brown, McCaffrey). Chase's anytime TD at -220 is the priciest leg but rides Cincinnati's high team total. Risks: Burrow's rib soreness and Chase Brown's ankle (questionable). Both games are independent, which is the only structural protection. Confidence 7/10. Risk: low for a parlay, but two heavy favorites at -325 and -451 each carry real upset risk.
 
-### Ticket #2 — Aggressive
-- **Love yards and 2+ TDs:** Packers-Bears total is 48.5 with Chicago -3.5, which implies a trailing, pass-heavy Green Bay script. Love's Over 1.5 TD price (-124) is the sharper-than-expected leg because the Bears secondary is reportedly thin (specific names unconfirmed).
-- **Loveland Over 29.5:** Returns from a knee sprain as a full practice participant after three missed games; a low bar if usage is normal. Positive correlation with a Chicago-leading shootout.
-- **Waddle + Shakir Over 97.5:** Combo prop in the 52.5-total game; passing volume is likely if Denver keeps pace.
-- **Risk:** Love yards and TDs are strongly correlated with each other (good), but Loveland's snap count is a load-management risk. Confidence **4/10**.
+**Ticket #2 — Aggressive props SGP.** Burrow's line is 298.5 (-112) in an indoor game with a 53.5 total, and SI/others like his over against the Colts' secondary. Chase (96.5) and Higgins (76.5) are the core of that game script. Cincinnati's defense has allowed the most receiving yards to tight ends in the league, which supports Warren's 43.5 (VSiN's model projects about 57). Taylor over 57.5 rushing fits even if the Colts trail, since he's their main back, but a lopsided script could cut his carries. Negative correlation: Taylor's rushing volume depends on the Colts staying close, while Burrow and Chase overs lean toward a Bengals blowout where the passing game stays aggressive. Warren is the likely beneficiary if Indy trails, which partly offsets this. Confidence 4/10. Risk: high; four overs must all clear.
 
-### Ticket #3 — Aggressive (ATD)
-- **Cook, Allen:** Bills' high-total game gives them the highest TD equity on the slate; both are heavy-juice. Allen's rushing TD role is stable.
-- **Jacobs:** Goal-line back in a game Chicago is favored in; lead script is mildly negative but the 48.5 total supports scoring.
-- **Smith-Njigba:** Target hub in an offense that has lost Charbonnet; priced near even.
-- **Corum:** Plus money with Rams depth hit; volume depends on game flow.
-- **Risk:** Five legs with real TD variance; Bills legs positively correlate. Confidence **3/10**.
+**Ticket #3 — Longshot.** This adds Higgins and Richardson's rushing line (49.5) to ticket #2. Richardson's case: the Bengals have allowed 430 rushing yards to opposing QBs (about 30.7 per game, the most in the league), and BettingPros and ESPN both liked the over. The risk is that six overs in one game need both teams to move the ball, and Richardson running a lot hurts his passing efficiency while Taylor's carries could shrink. Cincinnati's pass volume only helps if Burrow plays through the rib issue. Confidence 2/10. Risk: very high; this is a lottery ticket and the combined payout is only roughly estimated.
 
-### Ticket #4 — Aggressive longshot
-- Mixes the best volume props across the Packers-Bears and Bills-Broncos games. **Harvey Over 32.5 receiving** benefits from a trailing Denver; **Stafford Over 0.5 rushing yards** is a near-coin-flip at plus money (any scramble or kneel-down counts only if net positive; kneel-downs can hurt). **Watson ATD (+125)** is a Packers receiver with a high TD rate.
-- **Risk:** Shares legs with Ticket #2; Harvey (trailing script) is negatively correlated with a comfortable Bills win in Ticket #1. Confidence **2/10**.
-
-*Parlays are high-variance and nothing here is guaranteed.*
-
-## Evening Update (5:40 PM ET)
-
-No new tickets this run. Only Rams at Seahawks (8:15 PM ET) is left on the NFL slate, and I could not find posted player props for it. For the NBA Christmas card, tonight's Thunder at Timberwolves (8:00 PM ET) and Nuggets at Warriors (10:30 PM ET), the only lines I found are August opening numbers with no props. I did not guess lines to fill out tickets, so the morning tickets stand.
-
-**Injury/status changes**
-
-- **Seahawks Team Total Over 20.5 (Ticket #1):** DraftKings now shows Seattle -4.5 (ML -230) with a 41.5 total, which implies about 23 points for Seattle. That is a better cushion than this morning. Davante Adams and Puka Nacua are both on IR for the Rams.
-- **Jaxon Smith-Njigba ATD (Ticket #3):** Zach Charbonnet is still questionable (concussion protocol), which keeps Seattle's receiving and backfield workload uncertain.
-- **Blake Corum ATD (Ticket #3):** Rams questionable list is Omar Speights and Josh Wallace (defense only). No new offensive scratches found.
-- **Bills/Broncos (Tickets #1-#4):** I found no confirmed inactives for this 4:30 PM ET game. Denver lists Alex Singleton, Mike McGlinchey and Jonathan Cooper as questionable. Check inactives before kickoff.
-- **Packers/Bears (Tickets #2-#4):** The 1:00 PM ET game has likely finished, but I could not confirm a result or final box score, so I cannot say how those legs graded.
+**Ticket #4 — TD props across two games.** Higgins (-130) is the second option behind Chase in a high-total game. Taylor (-155) is the Colts' primary goal-line back. Jefferson (-130, FanDuel) is the Vikings' top target, but Minnesota's offense faces a Washington defense ranked 24th in yards allowed that gives up a touchdown on 64% of red-zone trips (23rd), and Carson Wentz is listed out for Minnesota, so check who starts. Chase's 96.5 yards pairs with the TD legs through the same Bengals-passing script. Anytime TD legs have high variance independent of matchup. Confidence 4/10. Risk: high; one failed TD sinks it.
 
 Sources:
-- [CBS Sports — NFL Christmas betting guide](https://www.cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers/)
-- [FOX Sports — 2026 NFL Christmas odds](https://www.foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games)
-- [RotoBaller — NFL Christmas Day player props](https://www.rotoballer.com/nfl-betting-picks-player-props-for-christmas-day/2028315)
-- [Action Network — Christmas anytime TD props](https://www.actionnetwork.com/nfl/nfl-anytime-touchdown-scorer-player-props-friday-christmas-week-16-picks)
-- [The Lines — Christmas anytime TD props](https://www.thelines.com/nfl/player-props/anytime-touchdown-scorer-today-12-25-x-mas-td-punch-ins/)
-- [SI — Rams vs Seahawks odds, injuries, trends](https://www.si.com/betting/rams-vs-seahawks-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026)
-- [SI — Bills vs Broncos odds, injuries, trends](https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026)
-- [Covers — NBA Christmas Day odds (August opening lines)](https://www.covers.com/nba/christmas-day-odds-picks-predictions-2026)
+- [ESPN: Bengals-Colts betting preview and props](https://www.espn.com/espn/betting/story/_/id/50873890/nfl-week-16-odds-bengals-colts-betting-preview)
+- [Covers: Commanders vs Vikings odds and defensive trends](https://www.covers.com/nfl/commanders-vs-vikings-prediction-picks-odds-dec-26-2026)
+- [SI: Commanders vs Vikings odds and injuries](https://www.si.com/betting/commanders-vs-vikings-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026)
+- [SI: Bengals vs Colts best prop bets](https://www.si.com/betting/bengals-vs-colts-best-nfl-prop-bets-for-week-16-bet-joe-burrow-to-torch-colts-secondary-2026)
+- [VSiN: Bengals vs Colts predictions](https://vsin.com/nfl/bengals-vs-colts-predictions-week-16-odds-picks-and-player-props/)
+- [Bleacher Nation: Commanders at Vikings odds](https://www.bleachernation.com/betting/2026/12/26/commanders-vs-vikings-odds-week-16/)
+- [FanDuel Research: Jayden Daniels Week 16 vs Vikings](https://fanduel.com/research/jayden-daniels-nfl-fantasy-week-16-vs-vikings-2026)
+
+Parlays are high-variance and nothing here is guaranteed.
