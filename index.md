@@ -55,6 +55,16 @@ Jefferson's price comes from a separate source and a different book than the res
 
 **Ticket #4 — TD props across two games.** Higgins (-130) is the second option behind Chase in a high-total game. Taylor (-155) is the Colts' primary goal-line back. Jefferson (-130, FanDuel) is the Vikings' top target, but Minnesota's offense faces a Washington defense ranked 24th in yards allowed that gives up a touchdown on 64% of red-zone trips (23rd), and Carson Wentz is listed out for Minnesota, so check who starts. Chase's 96.5 yards pairs with the TD legs through the same Bengals-passing script. Anytime TD legs have high variance independent of matchup. Confidence 4/10. Risk: high; one failed TD sinks it.
 
+## Evening Update (5:34 PM ET)
+
+No new tickets this evening. I couldn't retrieve posted prices for any new legs: Commanders-Vikings (8:00 PM ET) only shows game lines (Vikings -7, total 41.5 to 42.5, moneyline between -285 and -325 depending on the source) and unpriced prop mentions (Daniels over 191.5 passing yards, Cousins 250+ passing yards). I won't guess odds, so the morning tickets stand. I also couldn't confirm the Bengals-Colts kickoff time or whether it has started, so check that before betting any of its legs.
+
+**Injury/status changes**
+
+- Commanders-Vikings starting QBs are not confirmed in anything I found; one preview names Kirk Cousins for Minnesota while the morning notes had Carson Wentz out. Check the Vikings' QB before betting Ticket #1's Vikings moneyline or Ticket #4's Jefferson TD.
+- Commanders WRs McLaurin, Brown and McCaffrey, plus OT Tunsil, are still listed on IR, which supports the lower-scoring Washington script.
+- Vikings moneyline has been seen as short as -285 (BetMGM), so Ticket #1's -325 leg may now pay slightly less.
+
 Sources:
 - [ESPN: Bengals-Colts betting preview and props](https://www.espn.com/espn/betting/story/_/id/50873890/nfl-week-16-odds-bengals-colts-betting-preview)
 - [Covers: Commanders vs Vikings odds and defensive trends](https://www.covers.com/nfl/commanders-vs-vikings-prediction-picks-odds-dec-26-2026)
