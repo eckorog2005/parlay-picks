@@ -2,14 +2,12 @@
 title: Parlay Picks
 ---
 
-# Today's Parlay Picks — 2026-12-29
+# Today's Parlay Picks — 2026-12-30
 
 > ⚠️ **Just for fun.** AI-generated picks, not betting advice, no guarantees. Gamble responsibly — 1-800-GAMBLER.
 
-No picks this morning. Tuesday's NFL slate is empty (Week 17 ended Monday night). I could not retrieve a verified NBA schedule, lines, props or injury report for today, and I won't invent numbers. The evening run will try again once lines are posted.
+No picks today: there are no NFL games on this Wednesday, and I couldn't retrieve verified NBA lines or player props for tonight's slate (search results were for other seasons), so I didn't invent any.
 
 Sources:
-- [ESPN NBA schedule](https://www.espn.com/nba/schedule/_/date/20261229) (returned no content)
-- NBA injury report search (no 2026-12-29 report found)
-
-Parlays are high-variance and nothing here is guaranteed.
+- [FantasyData NBA implied totals](https://fantasydata.com/nba/vegas-implied-team-totals?date=2026-12-29)
+- [Fox Sports NFL Week 17 odds](https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-17-lines-spreads-results-all-16-games)
