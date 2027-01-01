@@ -2,68 +2,65 @@
 title: Parlay Picks
 ---
 
-# Today's Parlay Picks — 2026-12-31
+# Today's Parlay Picks — 2027-01-01
 
 > ⚠️ **Just for fun.** AI-generated picks, not betting advice, no guarantees. Gamble responsibly — 1-800-GAMBLER.
 
-Slate: Ravens @ Bengals (TNF, 8:15 PM ET) plus the NBA New Year's Eve card. Lines below come from public articles retrieved this evening; prices marked "assumed" were not found and must be checked at your book.
+Slate: **NFL has no games today** (Week 17 resumes Saturday). **NBA has six games** (ET): SAS @ WAS 5:00, ORL @ DET 7:30, LAC @ TOR 7:30, PHI @ MIL 8:00, DAL @ HOU 8:30, BOS @ UTA 9:30. This is the morning run: player-prop lines were only partly posted, and many articles listed lines with no prices. Where a price wasn't found it says so, and combined odds for those tickets are rough estimates that assume standard -110 juice. Some prices are prediction-market contract prices (Polymarket/Kalshi) converted to American odds. No injury reports were confirmed, so check the late scratches before betting.
 
-**Ticket #1 — Conservative (2 legs, Bengals cover + Hill scrimmage yards)** · est. **+230**
+**Ticket #1 — Conservative (2 legs, big-dog spread covers)** · est. **+300**
 
-- **Bengals (CIN):** Spread **CIN -10.5** · -115 (bet365)
-- **Justice Hill (BAL):** Rushing + Receiving Yards **Over 59.5** · -115 (bet365)
+- **Wizards (WAS):** Spread **+12.5** · +104 (Polymarket, 49¢)
+- **Mavericks (DAL):** Spread **+14.5** · -104 (Polymarket, 51¢)
 
-Odds match the combo CBS Sports quoted at bet365 (+230). Lines move, so confirm before betting.
+Model-based edges only (Dimers ~55–56% cover each). Prediction-market prices converted to American odds.
 
-**Ticket #2 — Aggressive (4 legs, Bengals passing-game SGP props)** · est. **+1340**
+**Ticket #2 — Aggressive (4 legs, multi-game props plus a dog)** · est. **+3700**
 
-- **Joe Burrow (CIN):** Passing Yards **Over 280.5** · -115 (BetMGM)
-- **Ja'Marr Chase (CIN):** Receiving Yards **Over 87.5** · -115 (assumed)
-- **Justice Hill (BAL):** Rushing + Receiving Yards **Over 59.5** · -115 (bet365)
-- **Samaje Perine (CIN):** Anytime TD **Yes** · +120 (DraftKings)
+- **Alperen Sengun (HOU):** Assists **Over 7.5** · +150 (Kalshi, 40¢)
+- **VJ Edgecombe (PHI):** Points **Over 14.5** · +163 (Kalshi, 38¢)
+- **Jakob Poeltl (TOR):** Steals **Over 1.5** · +198 (FanDuel)
+- **Mavericks (DAL):** Spread **+14.5** · -104 (Polymarket, 51¢)
 
-Chase's price wasn't found, so -115 is an assumption. A real same-game parlay will likely price shorter than this straight multiplication.
+Kalshi and Polymarket prices converted to American odds. Legs are in separate games, so this is priced as independent.
 
-**Ticket #3 — Aggressive (4 legs, multi-game props: NFL + NBA)** · est. **+1370**
+**Ticket #3 — Aggressive (4 legs, Spurs–Wizards game-script props)** · est. **+1300**
 
-- **Justice Hill (BAL):** Rushing + Receiving Yards **Over 59.5** · -115 (bet365)
-- **Devin Booker (PHX):** Points **Over 27.5** · -121 (VSiN-cited)
-- **Luka Doncic (LAL):** Points **Over 34.5** · -110 (assumed)
-- **Ayo Dosunmu (MIN):** Assists **Over 4.5** · +125 (Fanatics)
+- **Wizards (WAS):** Spread **+12.5** · +104 (Polymarket)
+- **Spurs @ Wizards (SAS/WAS):** Game Total **Over 217.5** · odds not found
+- **Victor Wembanyama (SAS):** Points **Over 29.5** · odds not found
+- **A.J. Dybantsa (WAS):** Points **Over 18.5** · odds not found
 
-Doncic's price is assumed. NBA prop sources conflicted in places, so verify each line and injury status before tip.
+Odds for the last three legs weren't found. The combined price assumes -110 on each and must be checked at your book.
 
-**Ticket #4 — Aggressive Longshot (6 legs, Bengals blowout shootout)** · est. **+4900**
+**Ticket #4 — Aggressive longshot (6 legs, props plus underdog covers)** · est. **+15000**
 
-- **Bengals (CIN):** Spread **CIN -10.5** · -115 (bet365)
-- **Ravens @ Bengals:** Game Total **Over 51.5** · -110 (assumed)
-- **Joe Burrow (CIN):** Passing Yards **Over 280.5** · -115 (BetMGM)
-- **Ja'Marr Chase (CIN):** Receiving Yards **Over 87.5** · -115 (assumed)
-- **Samaje Perine (CIN):** Anytime TD **Yes** · +120 (DraftKings)
-- **Devin Booker (PHX):** Points **Over 27.5** · -121 (VSiN-cited)
+- **Alperen Sengun (HOU):** Assists **Over 7.5** · +150 (Kalshi, 40¢)
+- **VJ Edgecombe (PHI):** Points **Over 14.5** · +163 (Kalshi, 38¢)
+- **Jakob Poeltl (TOR):** Steals **Over 1.5** · +198 (FanDuel)
+- **Wizards (WAS):** Spread **+12.5** · +104 (Polymarket)
+- **Jazz (UTA):** Spread **+8.5** · +100 (Polymarket, 50¢)
+- **Magic (ORL):** Spread **+7.5** · +100 (Polymarket, 50¢)
 
-Legs are heavily correlated, so a book's combined price would be shorter than +4900.
+Prediction-market prices converted to American odds. All six legs are in separate games, so the multiplied price is about +15,900. I shaded it down to +15000 to be conservative.
 
-## Analysis
+## Explanations & Analysis
 
-**Ticket #1 (Conservative).** Baltimore is without Lamar Jackson (shut down since a Week 8 thumb fracture), so Jacoby Brissett starts, and the Ravens are on a short week after back-to-back overtime games. Safety Kyle Hamilton and CBs Marlon Humphrey and Chidobe Awuzie are out, and LT Ronnie Stanley is out too. Cincinnati won the first meeting 35-13, has an extra day of rest, and Burrow, Chase Brown and Perine were all cleared. The Bengals lean on a depleted secondary to cover. Hill is the Ravens' most productive back lately (102 rushing yards on 16 carries last week, over 65 scrimmage yards in five straight games, while Henry managed 24 on 17). If Baltimore trails, his receiving work grows, so the two legs correlate through a trailing script. Risk: a Bengals blowout could cut Baltimore's possessions; a late Brissett garbage-time collapse also hurts Hill's carries. Confidence: 6/10.
+**Ticket #1 — Conservative.** These are the two widest spreads on the board. The Spurs (30-6) are -820 on the moneyline at Washington, but a 12.5-point cover is a lot to ask on the second night of a holiday slate. The Mavericks at Houston (+14.5) is the same kind of play. Dimers' model gives the Wizards +12.5 about 55% and the Mavericks +14.5 about 56%. The two games don't affect each other. The risk is blowouts. Confidence: **5/10**.
 
-**Ticket #2 (Props SGP).** A Bengals offense facing a secondary missing Hamilton, Humphrey and Awuzie should be efficient through the air. Burrow at 280.5 yards, Chase at 87.5 and Perine for a touchdown all share the same game script (Cincinnati scoring freely). Hill is the hedge: if Baltimore trails he gets checkdown volume. Negative correlation: a big Bengals lead could lead to more runs and fewer Burrow yards, and Hill's yards need Baltimore to stay in the game. Burrow is returning from a rib injury, so watch inactives. Confidence: 4/10.
+**Ticket #2 — Props.** Sengun over 7.5 assists is Dimers' top-rated prop (9.3% edge). He is the Rockets' hub, and a big home favorite against Dallas keeps his minutes up. Edgecombe over 14.5 comes from the model on the Kalshi price, and the 76ers are favorites at Milwaukee (81% per Dimers), which supports a full workload. Poeltl over 1.5 steals is a high-variance flag at +198 with a model edge for Toronto vs. the Clippers. The Mavericks +14.5 leg adds the Ticket #1 edge. All four legs are separate games, so nothing is negatively correlated. Confidence: **3/10**. Steals and a 40% assist line are volatile.
 
-**Ticket #3 (Multi-game props).** Hill is the NFL anchor. Booker over 27.5 points against the Knicks is a usage-driven Suns play (VSiN). Doncic over 34.5 is a high bar and relies on Lakers volume against the Pelicans. Dosunmu over 4.5 assists carries plus-money in a Nuggets-Timberwolves game. Legs are in different games, so correlation is minimal, but the NBA lines come from secondary articles that disagreed on other players, so verify injuries and minutes. Confidence: 3/10.
+**Ticket #3 — Spurs–Wizards script.** The pitch is a game where Washington stays within reach while both teams score. The total is 217.5 with the Spurs -12.5. Wembanyama's points line is 29.5, and a competitive game keeps him on the floor into the fourth quarter. The Wizards' top scorers (Dybantsa 18.5, Trae Young 18.5 points) would gain from a high-possession game. The main negative correlation is that a Spurs blowout helps neither the Wizards cover nor Dybantsa's points nor the over if starters sit. Wembanyama's over also leans against the Wizards cover if he scores 40 in a rout. Confidence: **3/10**. No prices were found for three legs, so treat the odds as a placeholder.
 
-**Ticket #4 (Longshot).** Pure Bengals-blowout-and-shootout build: the spread cover, the over (a SportsLine model gave the Over about a 60% simulated probability, projecting Bengals 32, Ravens 25), Burrow's yards, Chase's yards, and Perine scoring, plus Booker as a diversifier. The spread and the over pull against each other if Baltimore's offense stalls, and a lopsided game script can bench starters late. Confidence: 2/10.
+**Ticket #4 — Longshot.** This combines Ticket #2's props with three underdog covers (Wizards +12.5, Jazz +8.5, Magic +7.5), each priced near even with a model edge of about 4–6%. Six independent legs at even-ish prices is roughly a 1-in-100 result. The Celtics at Utah is the one spot where reported absences on Utah's side (per a secondary source I couldn't open) may be less reliable, so recheck the injury news. Confidence: **1/10**. This is a lottery ticket.
 
-**Data limits:** Several betting sites weren't reachable from this session, so the NBA slate was built from sparse, partly conflicting articles and prop prices marked "assumed" were not verified. Sportsbooks may list different lines.
+**Data gaps:** ESPN/NBA.com, Basketball Sphere and Sportnews Africa weren't reachable from this environment. Props for the Spurs–Wizards game came from Bleacher Nation with lines but no prices. No reliable injury reports were found, including for Detroit. Lines move, so confirm everything at your book.
 
 Parlays are high-variance and nothing here is guaranteed.
 
-Sources:
-- [Action Network: Ravens vs. Bengals](https://www.actionnetwork.com/news/ravens-vs-bengals-nfl-betting-promos-odds-prediction-how-to-watch)
-- [CBS Sports: Bengals vs. Ravens TNF preview](https://www.cbssports.com/betting/news/bengals-vs-ravens-odds-prediction-betting-preview-time-thursday-night-football-picks-best-bets-at-bet365/)
-- [SportsBettingDime: Final Ravens vs Bengals injury reports](https://www.sportsbettingdime.com/news/nfl/final-ravens-vs-bengals-injury-reports-updates-on-joe-burrow-chase-brown-kyle-hamilton-more/)
-- [Lindy's Sports: Ravens vs. Bengals injury report](https://lindyssports.com/nfl/baltimore-ravens/ravens-vs-bengals-injury-report-kyle-hamilton-marlon-humphrey-ronnie-stanley-out-joe-burrow-chase-brown-cleared)
-- [VSiN: NBA best bets and player props, Dec. 31](https://vsin.com/nba/nba-predictions-today-best-bets-and-player-props-for-thursday-december-31/)
-- [Covers: NBA player props, Dec. 31, 2026](https://www.covers.com/nba/player-props-thursday-dec-31-2026)
-- [Dimers: NBA player props, Dec. 31, 2026](https://www.dimers.com/nba/news/nba-player-props-12-31-2026-ac)
-- [Fubo: Bucks vs. Hawks, Dec. 31 (NBA slate times)](https://fubo.tv/news/nba/milwaukee-bucks-vs-atlanta-hawks-where-to-watch-december-31-2026)
+**Sources:**
+
+- [Dimers — NBA best bets 1/1/2027](https://www.dimers.com/nba/news/nba-best-bets-01-01-2027-ac)
+- [Dimers — NBA player props 1/1/2027](https://www.dimers.com/nba/news/nba-player-props-01-01-2027-ac)
+- [Bleacher Nation — Spurs vs. Wizards predictions](https://www.bleachernation.com/picks/2027/01/01/spurs-vs-wizards-predictions-best-bets-and-odds-friday-january-1-2027/)
+- [ESPN — NFL Week 17 schedule](https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2)
