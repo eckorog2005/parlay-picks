@@ -56,6 +56,42 @@ Prediction-market prices converted to American odds. All six legs are in separat
 
 **Data gaps:** ESPN/NBA.com, Basketball Sphere and Sportnews Africa weren't reachable from this environment. Props for the Spurs–Wizards game came from Bleacher Nation with lines but no prices. No reliable injury reports were found, including for Detroit. Lines move, so confirm everything at your book.
 
+## Evening Update (5:34 PM ET)
+
+**Ticket #5 — Aggressive (4 legs, steals and rebounds props plus a Magic cover)** · est. **+4100**
+
+- **Zaccharie Risacher (DAL):** Rebounds **Over 5.5** · +156 (Kalshi, 39¢)
+- **LeBron James (PHI):** Steals **Over 1.5** · +188 (FanDuel)
+- **Derrick White (BOS):** Steals **Over 1.5** · +186 (Kalshi, 35¢)
+- **Magic (ORL):** Spread **+6.5** · +100 (Polymarket, 50¢)
+
+Kalshi and Polymarket prices converted to American odds. Legs are in separate games, so this is priced as independent.
+
+**Ticket #6 — Aggressive longshot (6 legs, prop pair plus underdog covers and a Celtics cover)** · est. **+13000**
+
+- **Celtics (BOS):** Spread **-10.5** · +135 (BetMGM)
+- **Bucks (MIL):** Spread **+11.5** · +100 (Novig, 50¢)
+- **Mavericks (DAL):** Spread **+13.5** · -108 (Polymarket, 52¢)
+- **Magic (ORL):** Spread **+6.5** · +100 (Polymarket, 50¢)
+- **Zaccharie Risacher (DAL):** Rebounds **Over 5.5** · +156 (Kalshi, 39¢)
+- **LeBron James (PHI):** Steals **Over 1.5** · +188 (FanDuel)
+
+Prediction-market prices converted to American odds. The straight multiplication comes to about +13,200; I shaded it down. The Mavericks cover and the Risacher rebounds leg are in the same game, and they are positively related if Dallas hangs around.
+
+**Injury/status changes**
+
+- The Spurs–Wizards game (5:00 PM ET) has already tipped, so no new legs were built from it. Tickets #1, #3 and #4 carry the Wizards +12.5 leg at the morning price, which can no longer be bet pre-game.
+- Lines moved since this morning: Wizards now +11.5 (was +12.5), Mavericks +13.5 (was +14.5), Magic +6.5 (was +7.5). Tickets #1, #2 and #4 use the morning numbers, so re-price them.
+- I couldn't find a confirmed injury report or late scratch for any morning leg. Check the official NBA report before tip.
+
+**Evening analysis**
+
+**Ticket #5.** Risacher's rebounds over 5.5 is Dimers' top prop (11.1% edge, 50.1% model probability vs. 39% implied), and Dallas at Houston keeps him on the floor as a starter-level wing. LeBron over 1.5 steals at +188 is a high-variance market, but the 76ers at Milwaukee gives him a full workload against a Bucks team the model expects to be competitive. White over 1.5 steals is a Kalshi price with a model edge on Boston at Utah. The Magic +6.5 at Detroit is priced at even money with a 52.9% model probability. Negative correlation: a Celtics blowout could shorten White's minutes. Confidence: **3/10**. Steals props are volatile.
+
+**Ticket #6.** The Celtics -10.5 at +135 is Dimers' biggest spread edge (7.9%), which is unusually generous for a double-digit favorite and the reason for the plus price. The Bucks +11.5, Mavericks +13.5 and Magic +6.5 are all around 53–56% per the model. Tension: the Celtics leg wants a blowout, while the underdog legs and LeBron's steals prop want close games, but they are in separate games. Confidence: **1/10**. Lottery ticket.
+
+**Data gaps:** The web search returned only 2026 material for props, so the evening picks come from the Dimers pages alone (Kalshi/Polymarket prices plus a few sportsbook prices). No fresh injury report could be retrieved.
+
 Parlays are high-variance and nothing here is guaranteed.
 
 **Sources:**
